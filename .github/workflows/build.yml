@@ -1,0 +1,70 @@
+name: Auto Build FLEX dylib
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    # dylib 只能在 macOS 环境编译，这里不能改成 ubuntu
+    runs-on: macos-latest
+
+    steps:
+      - name: 1. 检出仓库代码
+        uses: actions/checkout@v4
+
+      - name: 2. 查看编译环境
+        run: |
+          sw_vers
+          xcodebuild -version
+          xcode-select -p
+
+      - name: 3. 安装 ldid / xz
+        run: brew install ldid xz || true
+
+      - name: 4. 安装 Theos
+        run: |
+          echo "THEOS=$HOME/theos" >> "$GITHUB_ENV"
+          git clone --recursive --depth 1 https://github.com/theos/theos.git "$HOME/theos" \
+            || git clone --recursive https://github.com/theos/theos.git "$HOME/theos"
+
+      # ★ 这一步就是修复 "Your chosen SDK ... does not appear to exist" 的关键
+      # Theos 自身不带 iOS SDK，必须手动把 SDK 放进 $THEOS/sdks
+      - name: 5. 安装 iPhoneOS16.5 SDK
+        run: |
+          mkdir -p "$THEOS/sdks"
+          cd "$THEOS/sdks"
+          curl -L --retry 3 --retry-delay 5 -o sdk.tar.xz \
+            https://github.com/theos/sdks/releases/download/master-146e41f/iPhoneOS16.5.sdk.tar.xz
+          tar -xf sdk.tar.xz
+          rm -f sdk.tar.xz
+          echo "----- 已安装的 SDK -----"
+          ls -1
+          test -d iPhoneOS16.5.sdk
+
+      - name: 6. 编译 dylib
+        working-directory: ./theos_project
+        run: |
+          make clean
+          make
+
+      - name: 7. 打包 deb（可选，失败不影响 dylib 产物）
+        continue-on-error: true
+        working-directory: ./theos_project
+        run: make package
+
+      - name: 8. 收集产物
+        run: |
+          mkdir -p output
+          find theos_project -name "*.dylib" -exec cp -v {} output/ \;
+          find theos_project -name "*.deb"   -exec cp -v {} output/ \; || true
+          echo "----- output -----"
+          ls -la output/
+
+      - name: 9. 上传产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: FLEX-dylib
+          path: output/*
+          if-no-files-found: error
