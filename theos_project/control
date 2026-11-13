@@ -1,9 +1,0 @@
-Package: com.ming0320.flexloader
-Name: FLEXLoader
-Version: 1.0.0
-Architecture: iphoneos-arm
-Description: FLEX debug panel loader for SpringBoard
-Maintainer: Ming0320
-Author: Ming0320
-Section: Tweaks
-Depends: mobilesubstrate
