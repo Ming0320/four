@@ -1,0 +1,2895 @@
+{
+    "FileVersion": "1.0.0",
+    "PackageName": "DefaultPackage",
+    "PackageVersion": "2026-11-25-900",
+    "Wrappers": [
+        {
+            "BundleGUID": "4e61bbaff5fd90259fe77cd0bfbff295",
+            "FileName": "defaultpackage_assets__app.bundle"
+        },
+        {
+            "BundleGUID": "ca472e56e721bc71ee166aa9b1c3d526",
+            "FileName": "defaultpackage_assets_data_role_2d_actor001-1.bundle"
+        },
+        {
+            "BundleGUID": "c930e9f3a58095af319feeaee1799fd9",
+            "FileName": "defaultpackage_assets_data_role_2d_actor001.bundle"
+        },
+        {
+            "BundleGUID": "bf442665d82a3fce9a1c52b33f6513bc",
+            "FileName": "defaultpackage_assets_data_role_2d_monster000.bundle"
+        },
+        {
+            "BundleGUID": "b4de176ec3b380f1b602135cf1768a2b",
+            "FileName": "defaultpackage_assets_data_role_2d_monster001.bundle"
+        },
+        {
+            "BundleGUID": "eb919c2cb412ba1d212bbd555ef7678c",
+            "FileName": "defaultpackage_assets_data_role_2d_monster002.bundle"
+        },
+        {
+            "BundleGUID": "85068677febc4b389971ed633e90a367",
+            "FileName": "defaultpackage_assets_data_role_2d_monster003.bundle"
+        },
+        {
+            "BundleGUID": "70ecbd578256d0591b1131c1f9dedcdf",
+            "FileName": "defaultpackage_assets_data_role_2d_monster004.bundle"
+        },
+        {
+            "BundleGUID": "f1ce21c2dcdc2c4e1693bb6ce9ad8a8f",
+            "FileName": "defaultpackage_assets_data_role_2d_monster005.bundle"
+        },
+        {
+            "BundleGUID": "1e7c59247e8af362896ddff4142288db",
+            "FileName": "defaultpackage_assets_data_role_2d_monster006.bundle"
+        },
+        {
+            "BundleGUID": "ed9bd6755718171c2aad08cf99369533",
+            "FileName": "defaultpackage_assets_data_role_2d_monster007.bundle"
+        },
+        {
+            "BundleGUID": "d61037e9181f5d0aba1fbe97cb3ff813",
+            "FileName": "defaultpackage_assets_data_role_2d_monster008.bundle"
+        },
+        {
+            "BundleGUID": "1cfbfe18115fb438841c64b855f79e8d",
+            "FileName": "defaultpackage_assets_data_role_2d_monster009.bundle"
+        },
+        {
+            "BundleGUID": "3fcf54d064db8798f295157c1d05a3ca",
+            "FileName": "defaultpackage_assets_data_role_2d_monster010.bundle"
+        },
+        {
+            "BundleGUID": "9f3de152213d01dd0ebd13d73098f880",
+            "FileName": "defaultpackage_assets_data_role_2d_monster011.bundle"
+        },
+        {
+            "BundleGUID": "e1871aff2f4e23ca68098253eb766f08",
+            "FileName": "defaultpackage_assets_data_role_2d_monster012.bundle"
+        },
+        {
+            "BundleGUID": "63e8b8a737ba57864eb4c56698d5a317",
+            "FileName": "defaultpackage_assets_data_role_2d_monster013.bundle"
+        },
+        {
+            "BundleGUID": "49249ab14fc95208ac387b2d0925d45e",
+            "FileName": "defaultpackage_assets_data_role_2d_monster014.bundle"
+        },
+        {
+            "BundleGUID": "7558fce5733fe627b26fb159c075d3a7",
+            "FileName": "defaultpackage_assets_data_role_2d_monster015.bundle"
+        },
+        {
+            "BundleGUID": "63906d5c96add6700e21df72064408a8",
+            "FileName": "defaultpackage_assets_data_role_2d_monster016.bundle"
+        },
+        {
+            "BundleGUID": "8601301f0f70e3c60140d80fd18da22b",
+            "FileName": "defaultpackage_assets_data_role_2d_monster017.bundle"
+        },
+        {
+            "BundleGUID": "851f15107ca91f04a43816c39e879884",
+            "FileName": "defaultpackage_assets_data_role_2d_monster018.bundle"
+        },
+        {
+            "BundleGUID": "ec77cb00078a38179c5f61927d404070",
+            "FileName": "defaultpackage_assets_data_role_2d_monster019.bundle"
+        },
+        {
+            "BundleGUID": "4f25006fbfe6a168409fc411ba59d384",
+            "FileName": "defaultpackage_assets_data_role_2d_monster020.bundle"
+        },
+        {
+            "BundleGUID": "aae737f20ebf7798b1a540675ffc26d2",
+            "FileName": "defaultpackage_assets_data_role_2d_monster021.bundle"
+        },
+        {
+            "BundleGUID": "100e98656276bf3f8789525dd5634057",
+            "FileName": "defaultpackage_assets_data_role_2d_monster022.bundle"
+        },
+        {
+            "BundleGUID": "f2dd3ac603fac05fb9ac07a7991e0734",
+            "FileName": "defaultpackage_assets_data_role_2d_monster023.bundle"
+        },
+        {
+            "BundleGUID": "353896924d4de48b96e6f468983f1c34",
+            "FileName": "defaultpackage_assets_data_role_2d_monster024.bundle"
+        },
+        {
+            "BundleGUID": "6fd296b1dc10b174879ad0539bd4477a",
+            "FileName": "defaultpackage_assets_data_role_2d_monster025.bundle"
+        },
+        {
+            "BundleGUID": "6740bbe11f7969785d52df04cb340051",
+            "FileName": "defaultpackage_assets_data_role_2d_monster026.bundle"
+        },
+        {
+            "BundleGUID": "6d38aee951273fab65b195a8ae584bf5",
+            "FileName": "defaultpackage_assets_data_role_2d_monster027.bundle"
+        },
+        {
+            "BundleGUID": "7aedd608944f85e8f3049fc0332c60bb",
+            "FileName": "defaultpackage_assets_data_role_2d_monster028.bundle"
+        },
+        {
+            "BundleGUID": "d976ed055cdbb6c7fe9983edbac7f6db",
+            "FileName": "defaultpackage_assets_data_role_2d_monster029.bundle"
+        },
+        {
+            "BundleGUID": "e4638fd92affd827a97df2b1ae466b7b",
+            "FileName": "defaultpackage_assets_data_role_2d_monster030.bundle"
+        },
+        {
+            "BundleGUID": "330431d82b9fc73a9ba88a42ba7cb647",
+            "FileName": "defaultpackage_assets_data_role_2d_monster031.bundle"
+        },
+        {
+            "BundleGUID": "d555ea5c44c91fb960ad62da3e4c7aae",
+            "FileName": "defaultpackage_assets_data_role_2d_monster032.bundle"
+        },
+        {
+            "BundleGUID": "edf50352ad91d29fba85d76145dccfbf",
+            "FileName": "defaultpackage_assets_data_role_2d_monster033.bundle"
+        },
+        {
+            "BundleGUID": "0418e5c1302d8ba8be7a2ea2b66f30a9",
+            "FileName": "defaultpackage_assets_data_role_2d_monster034.bundle"
+        },
+        {
+            "BundleGUID": "d363263cf762ec86d78cec0bb4747b9f",
+            "FileName": "defaultpackage_assets_data_role_2d_monster035.bundle"
+        },
+        {
+            "BundleGUID": "45531bc05e447bac350a70abfdf935d4",
+            "FileName": "defaultpackage_assets_data_role_2d_monster036.bundle"
+        },
+        {
+            "BundleGUID": "8eee0f8f13b718448aa8bb9aa3e849ff",
+            "FileName": "defaultpackage_assets_data_role_2d_monster037.bundle"
+        },
+        {
+            "BundleGUID": "605374033ad33bbb54fd3a574c582eb1",
+            "FileName": "defaultpackage_assets_data_role_2d_monster038.bundle"
+        },
+        {
+            "BundleGUID": "e3087a7cf0ab177255293bd28a34dd4e",
+            "FileName": "defaultpackage_assets_data_role_2d_monster039.bundle"
+        },
+        {
+            "BundleGUID": "08a477a3a4ce5983eceb79f5d5d37336",
+            "FileName": "defaultpackage_assets_data_role_2d_monster040.bundle"
+        },
+        {
+            "BundleGUID": "2553b9985db1cc0674a62c350d2eb2cd",
+            "FileName": "defaultpackage_assets_data_role_2d_monster041.bundle"
+        },
+        {
+            "BundleGUID": "5af40103470d8605deb9a6ae02b75ec8",
+            "FileName": "defaultpackage_assets_data_role_2d_monster042.bundle"
+        },
+        {
+            "BundleGUID": "bb94b65116d6184cf167e990b92538cd",
+            "FileName": "defaultpackage_assets_data_role_2d_monster043.bundle"
+        },
+        {
+            "BundleGUID": "96267cdc22bbd35593ea9e4c971c3119",
+            "FileName": "defaultpackage_assets_data_role_2d_monster044.bundle"
+        },
+        {
+            "BundleGUID": "2b7f8463d6ec80b1896ff30038f623f7",
+            "FileName": "defaultpackage_assets_data_role_2d_monster045.bundle"
+        },
+        {
+            "BundleGUID": "374dafacfc6fee5d5b012f4e01cda715",
+            "FileName": "defaultpackage_assets_data_role_2d_monster046.bundle"
+        },
+        {
+            "BundleGUID": "3674ae1179d025e6d488c99f173b98c8",
+            "FileName": "defaultpackage_assets_data_role_2d_monster047.bundle"
+        },
+        {
+            "BundleGUID": "65aa66ef22fea03c11d6d2e343af4802",
+            "FileName": "defaultpackage_assets_data_role_2d_monster048.bundle"
+        },
+        {
+            "BundleGUID": "808434b3d1ddaefda6b279c4fc860b46",
+            "FileName": "defaultpackage_assets_data_role_2d_monster049.bundle"
+        },
+        {
+            "BundleGUID": "debb456c9fb5d633736e1746a8211f5a",
+            "FileName": "defaultpackage_assets_data_role_2d_monster050.bundle"
+        },
+        {
+            "BundleGUID": "082c5def154b8718809cbcda1f09df54",
+            "FileName": "defaultpackage_assets_data_role_2d_monster051.bundle"
+        },
+        {
+            "BundleGUID": "e1c0761334646b040153f7c108daa001",
+            "FileName": "defaultpackage_assets_data_role_2d_monster052.bundle"
+        },
+        {
+            "BundleGUID": "128c55e5d22426ea9b1a92d0523df29d",
+            "FileName": "defaultpackage_assets_data_role_2d_monster053.bundle"
+        },
+        {
+            "BundleGUID": "fc514a6acc75110d386177692b650260",
+            "FileName": "defaultpackage_assets_data_role_2d_monster054.bundle"
+        },
+        {
+            "BundleGUID": "f22b1402019f26129d3018ffd1e10883",
+            "FileName": "defaultpackage_assets_data_role_2d_monster055.bundle"
+        },
+        {
+            "BundleGUID": "c0749ae7e9321cd7dda3282ac56eec01",
+            "FileName": "defaultpackage_assets_data_role_2d_monster056.bundle"
+        },
+        {
+            "BundleGUID": "6af578031b3621524030df36a8496d5a",
+            "FileName": "defaultpackage_assets_data_role_2d_monster057.bundle"
+        },
+        {
+            "BundleGUID": "b8bcbc43295e9850e0e297dcf90df495",
+            "FileName": "defaultpackage_assets_data_role_2d_monster058.bundle"
+        },
+        {
+            "BundleGUID": "39e82fb1b8c398930eb78eb44382f4c1",
+            "FileName": "defaultpackage_assets_data_role_2d_monster059.bundle"
+        },
+        {
+            "BundleGUID": "f69554bfbe9d2bb657c3367de8dd0cb0",
+            "FileName": "defaultpackage_assets_data_role_2d_monster060.bundle"
+        },
+        {
+            "BundleGUID": "adc86d2005824b9c925be161e8b63bae",
+            "FileName": "defaultpackage_assets_data_role_2d_monster061.bundle"
+        },
+        {
+            "BundleGUID": "48d50bc3c8714b72531fb155bba67eba",
+            "FileName": "defaultpackage_assets_data_role_2d_monster062.bundle"
+        },
+        {
+            "BundleGUID": "7d559ffef9b759f1d8de5fd96d116c77",
+            "FileName": "defaultpackage_assets_data_role_2d_monster063.bundle"
+        },
+        {
+            "BundleGUID": "93568efd8756691b87572d20aed07beb",
+            "FileName": "defaultpackage_assets_data_role_2d_monster064.bundle"
+        },
+        {
+            "BundleGUID": "cc78de3d2ed10a4d485ecedb48f7ecfb",
+            "FileName": "defaultpackage_assets_data_role_2d_monster065.bundle"
+        },
+        {
+            "BundleGUID": "b6b234c8681acb36843a2bc0f1f7b53f",
+            "FileName": "defaultpackage_assets_data_role_2d_monster066-1.bundle"
+        },
+        {
+            "BundleGUID": "f758ab134de2ba508b021bebed3f8663",
+            "FileName": "defaultpackage_assets_data_role_2d_monster066.bundle"
+        },
+        {
+            "BundleGUID": "2334a40eccbf8f66e5ed41d5f9739136",
+            "FileName": "defaultpackage_assets_data_role_2d_monster067-1.bundle"
+        },
+        {
+            "BundleGUID": "0b7b94ae9510924f076d79105cf11199",
+            "FileName": "defaultpackage_assets_data_role_2d_monster067.bundle"
+        },
+        {
+            "BundleGUID": "8d076a6a44984f3e6a5445891eaf5dd2",
+            "FileName": "defaultpackage_assets_data_role_2d_monster069.bundle"
+        },
+        {
+            "BundleGUID": "5760b3bf6a85c6f6bf6f0ab9f7817fc7",
+            "FileName": "defaultpackage_assets_data_role_2d_monster070.bundle"
+        },
+        {
+            "BundleGUID": "341318e7347840bf3dc18308f7449306",
+            "FileName": "defaultpackage_assets_data_role_2d_monster100.bundle"
+        },
+        {
+            "BundleGUID": "5f3ae56544b6bd8cce00f4d1c1b23729",
+            "FileName": "defaultpackage_assets_data_role_2d_monster102.bundle"
+        },
+        {
+            "BundleGUID": "56f0f4a09ba9b66d6ed0df08b626be35",
+            "FileName": "defaultpackage_assets_data_role_2d_monster103.bundle"
+        },
+        {
+            "BundleGUID": "68ccebdca798a545067492994c513240",
+            "FileName": "defaultpackage_assets_data_role_2d_monster104.bundle"
+        },
+        {
+            "BundleGUID": "8bd5a1a40283fdae7701a5b6b0084d1e",
+            "FileName": "defaultpackage_assets_data_role_2d_monster105.bundle"
+        },
+        {
+            "BundleGUID": "c76032ce176bc5dbe099ed115ee684bf",
+            "FileName": "defaultpackage_assets_resourcesex_animations_actor001-1.bundle"
+        },
+        {
+            "BundleGUID": "08a924e1cf030fa64668a4b261dfa739",
+            "FileName": "defaultpackage_assets_resourcesex_animations_actor001.bundle"
+        },
+        {
+            "BundleGUID": "9b44511daca8f07379589ab621673993",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster000.bundle"
+        },
+        {
+            "BundleGUID": "5f0d320a95afe17270cdcc4f0165cc28",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster001.bundle"
+        },
+        {
+            "BundleGUID": "c73a3cdd9ffd57fbd12011da6a04fea4",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster002.bundle"
+        },
+        {
+            "BundleGUID": "52d31cfca80c0a88cb7b0310b334dfc6",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster003.bundle"
+        },
+        {
+            "BundleGUID": "eee818151e30020549d4f15069b948e8",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster004.bundle"
+        },
+        {
+            "BundleGUID": "06b4de4cc60d0df68bead9ca092f84cd",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster005.bundle"
+        },
+        {
+            "BundleGUID": "151916672226f921ece6d5750b67db37",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster006.bundle"
+        },
+        {
+            "BundleGUID": "4e009d32db84475b1b035dfde47f95ff",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster007.bundle"
+        },
+        {
+            "BundleGUID": "15cc058847cc620351edfd6bc5d030f3",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster008.bundle"
+        },
+        {
+            "BundleGUID": "39dd327e761bf7d8907bc5c5833bbec0",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster009.bundle"
+        },
+        {
+            "BundleGUID": "c869c8034115a4ad9924cd13b68f8c57",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster010.bundle"
+        },
+        {
+            "BundleGUID": "a0368ec8ce7894f10dd650db0c7c6379",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster011.bundle"
+        },
+        {
+            "BundleGUID": "7bb6e970b47369559a667d72ab29dddc",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster012.bundle"
+        },
+        {
+            "BundleGUID": "931f9d360b52d6484552b8d9de0bcc3c",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster013.bundle"
+        },
+        {
+            "BundleGUID": "7971d96c096f727f4ba29b6a24b6fcc6",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster014.bundle"
+        },
+        {
+            "BundleGUID": "733f407942a426832753058801b12619",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster015.bundle"
+        },
+        {
+            "BundleGUID": "3dfcd76dee4e8e983a96e9a018d15667",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster016.bundle"
+        },
+        {
+            "BundleGUID": "979932d206ff8de78b564aafd3085e4e",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster017.bundle"
+        },
+        {
+            "BundleGUID": "3a2514fda0ca4747472500b002748c5b",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster018.bundle"
+        },
+        {
+            "BundleGUID": "faa2c508e59f834f73738f13b7933e8b",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster019.bundle"
+        },
+        {
+            "BundleGUID": "925ec8f360c775949ea0a2aca43a7def",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster020.bundle"
+        },
+        {
+            "BundleGUID": "7fc4f5e15e3076d38bf0c4df9de580dd",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster021.bundle"
+        },
+        {
+            "BundleGUID": "1c365f2aae811bf155ce238ad403050e",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster022.bundle"
+        },
+        {
+            "BundleGUID": "854055a7b1bec725c47c56d2687ecd94",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster023.bundle"
+        },
+        {
+            "BundleGUID": "76a477990c15ba6277f1b0d5e655ab35",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster024.bundle"
+        },
+        {
+            "BundleGUID": "6664b7a9222f09f5494d63a447d4bd6e",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster025.bundle"
+        },
+        {
+            "BundleGUID": "656fbac835e0e51f5f80d56da326c897",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster026.bundle"
+        },
+        {
+            "BundleGUID": "586826ca8e6ad4536ddcb2857c023bd7",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster027.bundle"
+        },
+        {
+            "BundleGUID": "4d7f1fae2448978676657aff57ee38eb",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster028.bundle"
+        },
+        {
+            "BundleGUID": "9a5f20ea7a6ca4e0d5d2b3406d150fcb",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster029.bundle"
+        },
+        {
+            "BundleGUID": "977bf6e23b6782a6f71a842db7b3c92b",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster030.bundle"
+        },
+        {
+            "BundleGUID": "e77042fa0b5e08d130124a6d44ff18cc",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster031.bundle"
+        },
+        {
+            "BundleGUID": "c278bb0b78f75c8d06b69fbd5762d7eb",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster032.bundle"
+        },
+        {
+            "BundleGUID": "2bb71feea293283a8779e8336f0d8ab2",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster033.bundle"
+        },
+        {
+            "BundleGUID": "26f3511afcac9f38b0dec61165b9b90d",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster034.bundle"
+        },
+        {
+            "BundleGUID": "946c1d29f8b42d7db503577286fdbbc5",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster035.bundle"
+        },
+        {
+            "BundleGUID": "1be08640310f96b67044a7c293bf22c7",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster036.bundle"
+        },
+        {
+            "BundleGUID": "db2b8aadb72dd1570ee94c4f8a7f3e75",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster037.bundle"
+        },
+        {
+            "BundleGUID": "d37240b305863a40451ade03c1e02ca2",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster038.bundle"
+        },
+        {
+            "BundleGUID": "fd6ba4689f4655fabb48080cd7e8aa54",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster039.bundle"
+        },
+        {
+            "BundleGUID": "02f3e86b11cfddf2085cea778337cddb",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster040.bundle"
+        },
+        {
+            "BundleGUID": "ead607fabcc47ebf61ffbd105fd74f9c",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster041.bundle"
+        },
+        {
+            "BundleGUID": "220658438fa47858ffaf35e671f6b0ad",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster042.bundle"
+        },
+        {
+            "BundleGUID": "b8dd093d52e215ae78a293d889696854",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster043.bundle"
+        },
+        {
+            "BundleGUID": "35083ec410d53b94fa06cf812ca3aa53",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster044.bundle"
+        },
+        {
+            "BundleGUID": "d8eeb93bf84ba55198fd0e79da0840a7",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster045.bundle"
+        },
+        {
+            "BundleGUID": "d7916ffa70c1cb23981707597edd0b3d",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster046.bundle"
+        },
+        {
+            "BundleGUID": "899ebfb506dcc87f51f707ce77d0ed38",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster047.bundle"
+        },
+        {
+            "BundleGUID": "120c47928d15e729150a807983a8c17b",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster048.bundle"
+        },
+        {
+            "BundleGUID": "e9af3bd06176b87e7cbeb1367d37b4f0",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster049.bundle"
+        },
+        {
+            "BundleGUID": "0999bc9499aa0d308bc651469eee6dae",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster050.bundle"
+        },
+        {
+            "BundleGUID": "3c63f6841307f1c951177da7a8a6f636",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster051.bundle"
+        },
+        {
+            "BundleGUID": "9ece6944453e31447760b893e0436b14",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster052.bundle"
+        },
+        {
+            "BundleGUID": "c541a4fdacc025cef3616a50d10ea3ad",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster053.bundle"
+        },
+        {
+            "BundleGUID": "c1722229a1ecaa2effc49a818d63e742",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster054.bundle"
+        },
+        {
+            "BundleGUID": "20c16ed6aeafd4c4059ebf33b4dbadd4",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster055.bundle"
+        },
+        {
+            "BundleGUID": "220ac80fa246dcc0ffef062375ca206f",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster056.bundle"
+        },
+        {
+            "BundleGUID": "8f395d7ca44cefe09f848aa1d8ecf661",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster057.bundle"
+        },
+        {
+            "BundleGUID": "42a4ffa725763826c91695dc5fde26ec",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster058.bundle"
+        },
+        {
+            "BundleGUID": "06833119479064ea0a7d638abfcfd3ab",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster059.bundle"
+        },
+        {
+            "BundleGUID": "38835e73d0e8f2f1174a6f5c3ade6709",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster060.bundle"
+        },
+        {
+            "BundleGUID": "c1bd8644df654f09ad37c84b8ab1c766",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster061.bundle"
+        },
+        {
+            "BundleGUID": "2d1c278e9e8a6c2420078568fe810fb5",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster062.bundle"
+        },
+        {
+            "BundleGUID": "a9b2e7fc401e11d307980233a88c37cb",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster063.bundle"
+        },
+        {
+            "BundleGUID": "691cfa190b0169c102e397756ec599e9",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster064.bundle"
+        },
+        {
+            "BundleGUID": "1cbb429ed8da25c05eee1745f688e332",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster065.bundle"
+        },
+        {
+            "BundleGUID": "ed911b9126e914864878e2147df3e329",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster066-1.bundle"
+        },
+        {
+            "BundleGUID": "6ba4dd3f03d89d2a710f046a51d38e75",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster066.bundle"
+        },
+        {
+            "BundleGUID": "8cf68db171367172ebddc55407262d42",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster067-1.bundle"
+        },
+        {
+            "BundleGUID": "4d11d382b6fafe8cb029852ce034f7c4",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster067.bundle"
+        },
+        {
+            "BundleGUID": "10be8ee2a55b638dee5d77716c2830f1",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster069.bundle"
+        },
+        {
+            "BundleGUID": "254e7a034e1cf80b8339b8080229b14f",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster070.bundle"
+        },
+        {
+            "BundleGUID": "a13ef037977d07ee7d0bbdaaba3750f5",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster100.bundle"
+        },
+        {
+            "BundleGUID": "8d52186dd9124a72fff831941d317bc6",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster102.bundle"
+        },
+        {
+            "BundleGUID": "a108edc267b8444b181a1c3d3d3d8a35",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster103.bundle"
+        },
+        {
+            "BundleGUID": "c2fcb4022d2665701ed060626e700330",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster104.bundle"
+        },
+        {
+            "BundleGUID": "bc644fa4c385ca94ac49e2756e50f386",
+            "FileName": "defaultpackage_assets_resourcesex_animations_monster105.bundle"
+        },
+        {
+            "BundleGUID": "1fe61bcac032080aca72c936a1d2ff6f",
+            "FileName": "defaultpackage_assets_resourcesex_audios_bgm_battle.bundle"
+        },
+        {
+            "BundleGUID": "b885756865fe097a7fd8d84e9e9cb6a0",
+            "FileName": "defaultpackage_assets_resourcesex_audios_bgm_map.bundle"
+        },
+        {
+            "BundleGUID": "3b3facdb3e9bcc37cf2103a73f34be51",
+            "FileName": "defaultpackage_assets_resourcesex_audios_foot.bundle"
+        },
+        {
+            "BundleGUID": "99f99d163d6daee02daaeb4a5dc141b0",
+            "FileName": "defaultpackage_assets_resourcesex_audios_skill.bundle"
+        },
+        {
+            "BundleGUID": "80395a5cd6af497cb0f30c4fcc346909",
+            "FileName": "defaultpackage_assets_resourcesex_audios_ui.bundle"
+        },
+        {
+            "BundleGUID": "8485a166f9afa9a17465854f050496c6",
+            "FileName": "defaultpackage_assets_resourcesex_datas.bundle"
+        },
+        {
+            "BundleGUID": "c517e41a869bac915ff6619236697f89",
+            "FileName": "defaultpackage_assets_resourcesex_fonts_bmfont.bundle"
+        },
+        {
+            "BundleGUID": "3b98942d603227790c8f9d2a8e141a7a",
+            "FileName": "defaultpackage_assets_resourcesex_fonts_gamefont.bundle"
+        },
+        {
+            "BundleGUID": "32c69cdada4fb458f991b919d99c0c1c",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_buff.bundle"
+        },
+        {
+            "BundleGUID": "3c838fffcad6b738517bb58234c9820f",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_bosstx.bundle"
+        },
+        {
+            "BundleGUID": "e6b37c61f386d110c66925884edbf5e0",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_common.bundle"
+        },
+        {
+            "BundleGUID": "717b38498e02da9521cd4eda28a7e92f",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_kunfufx.bundle"
+        },
+        {
+            "BundleGUID": "9405fe3e2f29fec1906b42e63a20ee36",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao000.bundle"
+        },
+        {
+            "BundleGUID": "b29a4062285f855327bdc64e5ce3c98e",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao001.bundle"
+        },
+        {
+            "BundleGUID": "2c0849030e091ae0e0a451dc58f4ead6",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao002.bundle"
+        },
+        {
+            "BundleGUID": "cc53edfc0400575530533af2f567a3d6",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao003.bundle"
+        },
+        {
+            "BundleGUID": "f788f0fba5d8b98493198efe38f309ef",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao004.bundle"
+        },
+        {
+            "BundleGUID": "f820e092c389d11d0ceab2758cdc649b",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao005.bundle"
+        },
+        {
+            "BundleGUID": "b7d3b143516c18fd00300d956a1dae66",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao006.bundle"
+        },
+        {
+            "BundleGUID": "9b9db187e19ec9428a03487575904aa6",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao007.bundle"
+        },
+        {
+            "BundleGUID": "c80133fa284032e5e2efef2fe44991e1",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao008.bundle"
+        },
+        {
+            "BundleGUID": "adc9cc9a6e570678a3f21e1cb60e1d63",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao009.bundle"
+        },
+        {
+            "BundleGUID": "93e0f272e1b8c22ee475132374bb98b2",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao010.bundle"
+        },
+        {
+            "BundleGUID": "9f2d21344319476119d799316e4295d5",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao011.bundle"
+        },
+        {
+            "BundleGUID": "5bb1dbb0f53059c150b0e38192d858d1",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao012.bundle"
+        },
+        {
+            "BundleGUID": "7c49f73046dd276f75fc64482f75db7e",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao013.bundle"
+        },
+        {
+            "BundleGUID": "bb6ebb40caacd420c1c588537a40a63d",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao014.bundle"
+        },
+        {
+            "BundleGUID": "e3543c99ad680a225237b4d230579775",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao015.bundle"
+        },
+        {
+            "BundleGUID": "58340d34b12d3837bba23bf170cd672b",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao016.bundle"
+        },
+        {
+            "BundleGUID": "55cbb07955392f150cc6dc1f9cdea548",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao017.bundle"
+        },
+        {
+            "BundleGUID": "e348fb5b335d0051ef07d0c39b5b6189",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao018.bundle"
+        },
+        {
+            "BundleGUID": "50ad9eb737132728462f7482197a1950",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao019.bundle"
+        },
+        {
+            "BundleGUID": "77ca7e39954cd6be614f14ac0b357eea",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao020.bundle"
+        },
+        {
+            "BundleGUID": "244ee97387358eea0d814b548225de04",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao021.bundle"
+        },
+        {
+            "BundleGUID": "dd5919724646b2ce043e2246ac83cec0",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao022.bundle"
+        },
+        {
+            "BundleGUID": "269bb1de3bf9b282cc89cc662f8a2fc6",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao023.bundle"
+        },
+        {
+            "BundleGUID": "152573eded0c0247383a26ea4e20bdf5",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao024.bundle"
+        },
+        {
+            "BundleGUID": "0ede5d46d9cab22e1523a4157d39bca0",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao025.bundle"
+        },
+        {
+            "BundleGUID": "c3f872334c2d7071f313fe0d97839e35",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao026.bundle"
+        },
+        {
+            "BundleGUID": "ba9f605e461dd7fd1964ad4dcf450217",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao027.bundle"
+        },
+        {
+            "BundleGUID": "dbf07839af826b51b4180dab45d13896",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao028.bundle"
+        },
+        {
+            "BundleGUID": "6de5ce1f8906ac86ae67d9730be99454",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao029.bundle"
+        },
+        {
+            "BundleGUID": "38d67cc8046f81a24aaaf669ed472a80",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao030.bundle"
+        },
+        {
+            "BundleGUID": "304dbf7f4f82401c2349144d899d6b74",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao031.bundle"
+        },
+        {
+            "BundleGUID": "9152065e6f6c783e24083478c4080266",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao032.bundle"
+        },
+        {
+            "BundleGUID": "323a82430ab3de235a67b09f577ee893",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao033.bundle"
+        },
+        {
+            "BundleGUID": "a6097cc79b62d98a8fb2a691a726366f",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao034.bundle"
+        },
+        {
+            "BundleGUID": "02d63e4ddb10e70c2391308603011f60",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao035.bundle"
+        },
+        {
+            "BundleGUID": "eaaab33cc0ccd6c9830fbd332bed03d4",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao036.bundle"
+        },
+        {
+            "BundleGUID": "512cf01a39f0580e2e1d5b1225b32a70",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao037.bundle"
+        },
+        {
+            "BundleGUID": "3626d48ce62b5652a6bfe18f96ccc0f2",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao038.bundle"
+        },
+        {
+            "BundleGUID": "babbffccffedf1d5442985e2d2efdc16",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao039.bundle"
+        },
+        {
+            "BundleGUID": "c63a5f3a81636ba4d40cf886d5b72ec2",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao040.bundle"
+        },
+        {
+            "BundleGUID": "cd7c864d9dbc1b1e96616c8275968a9a",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao041.bundle"
+        },
+        {
+            "BundleGUID": "0c3469f9cf0bdb973407354889b75783",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao042.bundle"
+        },
+        {
+            "BundleGUID": "516237ba040dc333780a2d2d5f7939cd",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao043.bundle"
+        },
+        {
+            "BundleGUID": "2ec8e5069de5c2197830349edf598291",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao044.bundle"
+        },
+        {
+            "BundleGUID": "6731398b679f25d4bf4276d98200a9d6",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao045.bundle"
+        },
+        {
+            "BundleGUID": "6eb60000aecfc26557942cb7ff2cb31b",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao046.bundle"
+        },
+        {
+            "BundleGUID": "ed436678e0a89917cf8aa0de9c493a4c",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao062.bundle"
+        },
+        {
+            "BundleGUID": "dbb9f7096063172e8549d2408d1d90be",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao063.bundle"
+        },
+        {
+            "BundleGUID": "820bf184cfd1c3a5642230f3a3ef9149",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao065.bundle"
+        },
+        {
+            "BundleGUID": "c2ffc3423a8c26faa85c3579d2d62bf5",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao066.bundle"
+        },
+        {
+            "BundleGUID": "6ee7c04e34c50c7bb6a8678d88c6e5f8",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao067.bundle"
+        },
+        {
+            "BundleGUID": "b0df4c56ca70eb774fd291ff5410213e",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao069.bundle"
+        },
+        {
+            "BundleGUID": "52d0a9392bd85eddd152acab554828e1",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao070.bundle"
+        },
+        {
+            "BundleGUID": "d8e46d548e4d3736db447aa8887e0edd",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_gongji_2.bundle"
+        },
+        {
+            "BundleGUID": "b737c9cfc367d9283ca139d433051ef5",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_gongji_3.bundle"
+        },
+        {
+            "BundleGUID": "aa59f8164f163d92c32f503975164886",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_gongji_4.bundle"
+        },
+        {
+            "BundleGUID": "14348da78e9a48e70b33da46b5f1bd54",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_gongji_5.bundle"
+        },
+        {
+            "BundleGUID": "50796cb45a678f22ed2c408f46d9be08",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_gongji_6.bundle"
+        },
+        {
+            "BundleGUID": "8b7add46e328f7773c30537b2251ccb4",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_jineng_1.bundle"
+        },
+        {
+            "BundleGUID": "95641e1249c7bf56b8076ab67de8928e",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_jineng_2.bundle"
+        },
+        {
+            "BundleGUID": "2b6273391ca0171591b4b5895b310073",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_jineng_3.bundle"
+        },
+        {
+            "BundleGUID": "cba3a482891a7d7b8f44568e062563ad",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_jineng_4.bundle"
+        },
+        {
+            "BundleGUID": "5538cc9830da56b5ded35d57c29bbfc8",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_jineng_5.bundle"
+        },
+        {
+            "BundleGUID": "3346392a7d230d32fb86bd9f51a0e4a6",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_jntexiao_texiao_zhujue_jineng_6.bundle"
+        },
+        {
+            "BundleGUID": "de94dd0c471dc3a6681cf5d8f5b4e21a",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_texiao.bundle"
+        },
+        {
+            "BundleGUID": "bd2a3af0c8bbf51ad0daf6978ae6eca5",
+            "FileName": "defaultpackage_assets_resourcesex_fxs_uitexiao.bundle"
+        },
+        {
+            "BundleGUID": "9652db99cdca729d3a0ad4af8bb2d042",
+            "FileName": "defaultpackage_assets_resourcesex_hotdll.bundle"
+        },
+        {
+            "BundleGUID": "57fc2eeea9699997d66ab6a4e6d1ba22",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_1.bundle"
+        },
+        {
+            "BundleGUID": "e8e9dba6038139532c044f09fd707164",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_10.bundle"
+        },
+        {
+            "BundleGUID": "bc41f84332deba1b50ad0d1e7df3f721",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_101.bundle"
+        },
+        {
+            "BundleGUID": "405c12e8fe9a32c50c47cc0fef01a772",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_102.bundle"
+        },
+        {
+            "BundleGUID": "d91bb651b7531f298228dbb7dbca57ea",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_103.bundle"
+        },
+        {
+            "BundleGUID": "ae5350dc6f2504b5f473ad196d2f981b",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_104.bundle"
+        },
+        {
+            "BundleGUID": "0aef36e5974a26b4de707e08d68fff77",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_105.bundle"
+        },
+        {
+            "BundleGUID": "b7d10df6ecdb592b19176cd6d2afb0e8",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_106.bundle"
+        },
+        {
+            "BundleGUID": "900c4b69a3f3f170fd880477d8189915",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_107.bundle"
+        },
+        {
+            "BundleGUID": "c3389afba011fdb32afef0958bdcdf50",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_108.bundle"
+        },
+        {
+            "BundleGUID": "f90cc085f87d2229b5c824448812c939",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_109.bundle"
+        },
+        {
+            "BundleGUID": "aeb86782db23b72a70ab6ff31f8446fa",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_10_1.bundle"
+        },
+        {
+            "BundleGUID": "ef550187302bd9f9f502070954887eac",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_11.bundle"
+        },
+        {
+            "BundleGUID": "472cca7d723ae15a4b79fabbf075be8e",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_12.bundle"
+        },
+        {
+            "BundleGUID": "dbc8d76203559f9df5a8930b4358abcf",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_13.bundle"
+        },
+        {
+            "BundleGUID": "b84c2f49cc286166f2b3f93e3a5a15d8",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_13_1.bundle"
+        },
+        {
+            "BundleGUID": "b61237d05671a08fb55585bad5db3585",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_14.bundle"
+        },
+        {
+            "BundleGUID": "ecd3636d68856158d8b5d61180e52bc4",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_14_1.bundle"
+        },
+        {
+            "BundleGUID": "0773719ea4f23e5b1339340179599bc8",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_14_2.bundle"
+        },
+        {
+            "BundleGUID": "969708ab8871563d7981b3287d203f77",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_15.bundle"
+        },
+        {
+            "BundleGUID": "c16839d557c7302226d77c87bd249f0c",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_15_1.bundle"
+        },
+        {
+            "BundleGUID": "d3710a73f29034de0bf2fa9898fed71a",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_16.bundle"
+        },
+        {
+            "BundleGUID": "c7421f9e3ae2d78ac73496f7f80608fc",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_17.bundle"
+        },
+        {
+            "BundleGUID": "a64557f0ee05dff741890a511b2c5e6b",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_17_1.bundle"
+        },
+        {
+            "BundleGUID": "799d97d6c899c68617ae19dca0886f9e",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_18.bundle"
+        },
+        {
+            "BundleGUID": "0e9a9e8b2f2b0293cdac629546202ad8",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_19.bundle"
+        },
+        {
+            "BundleGUID": "cd7e45f74b370ccd78474af9ed1d7940",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_19_1.bundle"
+        },
+        {
+            "BundleGUID": "90503ae6a6a22f88378fd4a669a2b1e2",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_19_2.bundle"
+        },
+        {
+            "BundleGUID": "c20be6ec7c6f52a45cf9d6b752827bc1",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_19_3.bundle"
+        },
+        {
+            "BundleGUID": "61a97d58922b831b5dea679992251053",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_1_1.bundle"
+        },
+        {
+            "BundleGUID": "8c505c2f815eaba12662407b1e946887",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_1_2.bundle"
+        },
+        {
+            "BundleGUID": "b5632e69562494f2029c43ea0ceb1b68",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_1_3.bundle"
+        },
+        {
+            "BundleGUID": "200f7e82327cd3def9434e7f8c4b4eed",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_1_4.bundle"
+        },
+        {
+            "BundleGUID": "372799bcb35b460e1f9c46524835a555",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_2.bundle"
+        },
+        {
+            "BundleGUID": "9d39d37e29857f43ce91f463e2faed4c",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_20.bundle"
+        },
+        {
+            "BundleGUID": "861252ef1189048f0bda298df210ab47",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_201.bundle"
+        },
+        {
+            "BundleGUID": "cd97b487c3006929407ff5e220540420",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_202.bundle"
+        },
+        {
+            "BundleGUID": "965d235cce14556771ad34609aecfc57",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_203.bundle"
+        },
+        {
+            "BundleGUID": "93a57f652444d6c98880b242df957c23",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_204.bundle"
+        },
+        {
+            "BundleGUID": "0388c3efdc70e186ccdb5f141fdae5a4",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_205.bundle"
+        },
+        {
+            "BundleGUID": "7f40caf075fffbaa1ca03b84d4f331f0",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_206.bundle"
+        },
+        {
+            "BundleGUID": "967701f327f4729ec1eb4730a26ad836",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_207.bundle"
+        },
+        {
+            "BundleGUID": "4c360386218807f242135e231c355107",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_208.bundle"
+        },
+        {
+            "BundleGUID": "35e04261980c601ec3990dcee8eb134d",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_209.bundle"
+        },
+        {
+            "BundleGUID": "8236a1930103a817f4ed694bc0e1dbb9",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_210.bundle"
+        },
+        {
+            "BundleGUID": "83cd8baa2a0820c2bdd1b7bcef7b85f9",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_3.bundle"
+        },
+        {
+            "BundleGUID": "42f4ea4f4bd1dbfd5b5eb0b78d803000",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_309.bundle"
+        },
+        {
+            "BundleGUID": "242effd00cc882f0a9bb5e47c133b6f5",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_310.bundle"
+        },
+        {
+            "BundleGUID": "3af3fe1fa78156ef1f11b8e4fcac0385",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_312.bundle"
+        },
+        {
+            "BundleGUID": "c966b38cfb096d15bb3d970e51c7d045",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_315.bundle"
+        },
+        {
+            "BundleGUID": "a73c39612efeebce9a1bf1025e1bc186",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_318.bundle"
+        },
+        {
+            "BundleGUID": "27d4187a72159f47a508572ac154f057",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_3_1.bundle"
+        },
+        {
+            "BundleGUID": "804be985be27499855d880fdc5f26ef4",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_3_2.bundle"
+        },
+        {
+            "BundleGUID": "8e67198c8d1a3d4b4163efd07abebd94",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_3_3.bundle"
+        },
+        {
+            "BundleGUID": "d75296ff040748cf3f615adbae01071a",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_4.bundle"
+        },
+        {
+            "BundleGUID": "2499ad1782c6d30f8898ad47bd29bbd1",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_400.bundle"
+        },
+        {
+            "BundleGUID": "f5dd9235d57606a44b02d6a156ea6afe",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_401.bundle"
+        },
+        {
+            "BundleGUID": "494de282cf74aa056d8647e10334689a",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_402.bundle"
+        },
+        {
+            "BundleGUID": "ed5787e78358dda53ea65d1a3125c94b",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_403.bundle"
+        },
+        {
+            "BundleGUID": "39c7322909536531acb7685e2261c6af",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_404.bundle"
+        },
+        {
+            "BundleGUID": "76be1a5c32268205ce240a993c37a196",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_405.bundle"
+        },
+        {
+            "BundleGUID": "3e933c8ce333d751b6eb9b57787f1f10",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_406.bundle"
+        },
+        {
+            "BundleGUID": "f23a1177339035c72792ea8211aeaafb",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_4_1.bundle"
+        },
+        {
+            "BundleGUID": "3de80c80e48c787ff0433f2effef5284",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_5.bundle"
+        },
+        {
+            "BundleGUID": "dfbdb355ecdb3365e24f676397f73e54",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_6.bundle"
+        },
+        {
+            "BundleGUID": "5760a0702a4fb26d615360e0faac531b",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_7.bundle"
+        },
+        {
+            "BundleGUID": "4b1aba7d3fa0d49675e320f92a9e5b98",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_7_1.bundle"
+        },
+        {
+            "BundleGUID": "704815e4e1893773340e158b956d88a5",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_8.bundle"
+        },
+        {
+            "BundleGUID": "fa8a0173a846650cf1ca863643af9cea",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_8_1.bundle"
+        },
+        {
+            "BundleGUID": "daaabc37541da131ec4de53b2d834abe",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_8_2.bundle"
+        },
+        {
+            "BundleGUID": "3710ea8ce55079622c59f239b1bd60ff",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_9.bundle"
+        },
+        {
+            "BundleGUID": "f6a7728700955e586913fc93b3e38352",
+            "FileName": "defaultpackage_assets_resourcesex_maps_map_9_1.bundle"
+        },
+        {
+            "BundleGUID": "72c98c0fee1420d99b8c540ea4328cf6",
+            "FileName": "defaultpackage_assets_resourcesex_materials.bundle"
+        },
+        {
+            "BundleGUID": "e3f47e139d0a5e375b91e5b419dc1b54",
+            "FileName": "defaultpackage_assets_resourcesex_prefabs_battle.bundle"
+        },
+        {
+            "BundleGUID": "2ab3c61786862f0b7e3c6a2ad1e6faaf",
+            "FileName": "defaultpackage_assets_resourcesex_prefabs_map.bundle"
+        },
+        {
+            "BundleGUID": "bdbdd3a015671e58a8dda6092b88ddb9",
+            "FileName": "defaultpackage_assets_resourcesex_tableres.bundle"
+        },
+        {
+            "BundleGUID": "f61ec73bd214cf7b11f410d515c499d8",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uibag.bundle"
+        },
+        {
+            "BundleGUID": "043f3de531d8760cb74afac27b4bdc5c",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uibattle.bundle"
+        },
+        {
+            "BundleGUID": "f830ef83e871bed7f7247a647b38af41",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uibattlearray.bundle"
+        },
+        {
+            "BundleGUID": "4d1aa451a0a259ebe5ea62d05dd52429",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uibattleground.bundle"
+        },
+        {
+            "BundleGUID": "f38d5dc89235595af2f2002e23df767a",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiboss.bundle"
+        },
+        {
+            "BundleGUID": "e72011f7412725531dc348583ed2bf4d",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uicook.bundle"
+        },
+        {
+            "BundleGUID": "65e7bdc76d74a869ef57a5e33d37f8c2",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uieconomic.bundle"
+        },
+        {
+            "BundleGUID": "77b703822b8bdae5aa1c963de820512e",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uienroll.bundle"
+        },
+        {
+            "BundleGUID": "1225c2e452d9dc280924de37fa365d79",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiexplore.bundle"
+        },
+        {
+            "BundleGUID": "ca4da5744703010b560223b38e3c9858",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uifireroad.bundle"
+        },
+        {
+            "BundleGUID": "d2b1d67fb1de4d9f6abc3b122d6bd3d9",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uigrowup.bundle"
+        },
+        {
+            "BundleGUID": "35d2844fddb3e328e9a4c96b8c136f36",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uihero.bundle"
+        },
+        {
+            "BundleGUID": "97566033dad3e9e57c7d159354158768",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiherogong.bundle"
+        },
+        {
+            "BundleGUID": "4eac7756d7f4cb01e8b642e5a376f6d5",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiheroinfo.bundle"
+        },
+        {
+            "BundleGUID": "63518372aec9f59acc2115e2c834ae4d",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiherorise.bundle"
+        },
+        {
+            "BundleGUID": "f6fd2fa296de65d8a58bca6c95e039ea",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiherotravel.bundle"
+        },
+        {
+            "BundleGUID": "125496f63889d37bd5738cd64d2220ca",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiinput.bundle"
+        },
+        {
+            "BundleGUID": "d220c010e247a57474f2a907d58963ff",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiloading.bundle"
+        },
+        {
+            "BundleGUID": "06caa8c16747f1df13267b9ecd6f1961",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uimainbg.bundle"
+        },
+        {
+            "BundleGUID": "92f64d091b750f241a8c1207af3f8cdc",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uimainpage.bundle"
+        },
+        {
+            "BundleGUID": "a8e9782f31d4e394a4d54c137a2f066c",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uimap.bundle"
+        },
+        {
+            "BundleGUID": "5ab09a4c073716d14009a7d0551e0434",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uimessagetip.bundle"
+        },
+        {
+            "BundleGUID": "ba87f349237c4e685c4b8cb400b6df1b",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uioffline.bundle"
+        },
+        {
+            "BundleGUID": "ae210e38192d75d7f515611d9945ffb9",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uipageturn.bundle"
+        },
+        {
+            "BundleGUID": "b3f00e07ca1ab3ae99e03647b4568608",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiplayer.bundle"
+        },
+        {
+            "BundleGUID": "83ffdf2b0628d6b418d338f216e40761",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uipractice.bundle"
+        },
+        {
+            "BundleGUID": "0c29fed29f372a89396d4da19cbec781",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiprogress.bundle"
+        },
+        {
+            "BundleGUID": "67f6bf7355ac50d196c57c8d46f20f58",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uipub.bundle"
+        },
+        {
+            "BundleGUID": "f9820739afcaeeb9174f415c8b6dec95",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uirecharge.bundle"
+        },
+        {
+            "BundleGUID": "390972d71f9b91d92e91fc365a24826f",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uireward.bundle"
+        },
+        {
+            "BundleGUID": "58a6bdf4b48685563e73bb6f4e7aafc1",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uisetting.bundle"
+        },
+        {
+            "BundleGUID": "836e71aa13bf27d57a9b8449495e5b55",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uishop.bundle"
+        },
+        {
+            "BundleGUID": "e69a7a95ffb63aaa874c7efa76844814",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiskill.bundle"
+        },
+        {
+            "BundleGUID": "df6937146cfdae105cf1e725e18b1d20",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uistory.bundle"
+        },
+        {
+            "BundleGUID": "9401e0c6c38abac62a14a1a7d996f640",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiswitchskin.bundle"
+        },
+        {
+            "BundleGUID": "5d390af209e733e67658503a3683c7db",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uitask.bundle"
+        },
+        {
+            "BundleGUID": "42a10b7bc2369e8ab440ee67faef2490",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiwelfare.bundle"
+        },
+        {
+            "BundleGUID": "e76aa2041ae688955a7f364b5431c952",
+            "FileName": "defaultpackage_assets_resourcesex_uiprefabs_uiworldmap.bundle"
+        },
+        {
+            "BundleGUID": "a736f755963949d255780eefb05cd092",
+            "FileName": "defaultpackage_assets_resourcesex_uis_chipicon.bundle"
+        },
+        {
+            "BundleGUID": "94a417a18ce950cce159fbd753ee6871",
+            "FileName": "defaultpackage_assets_resourcesex_uis_chipicon2.bundle"
+        },
+        {
+            "BundleGUID": "80880ec3a6405650cd7ce2c9318e499f",
+            "FileName": "defaultpackage_assets_resourcesex_uis_headicon.bundle"
+        },
+        {
+            "BundleGUID": "e656cd5212a68f27b8d1d926b055adb2",
+            "FileName": "defaultpackage_assets_resourcesex_uis_headicon2.bundle"
+        },
+        {
+            "BundleGUID": "b99cbc4614d82a87bb7b024de163e878",
+            "FileName": "defaultpackage_assets_resourcesex_uis_itemicon.bundle"
+        },
+        {
+            "BundleGUID": "d9325731bbf2605cf5410ced1c96dcf8",
+            "FileName": "defaultpackage_assets_resourcesex_uis_itemicon2.bundle"
+        },
+        {
+            "BundleGUID": "53d3d5459b9644c901d4929b34e79a5a",
+            "FileName": "defaultpackage_assets_resourcesex_uis_itemicon3.bundle"
+        },
+        {
+            "BundleGUID": "c48d22933be617135ea03dbc9ba64f63",
+            "FileName": "defaultpackage_assets_resourcesex_uis_itemicon4.bundle"
+        },
+        {
+            "BundleGUID": "5f1f85d7997bb630a61f71cf826b853a",
+            "FileName": "defaultpackage_assets_resourcesex_uis_kuangshi.bundle"
+        },
+        {
+            "BundleGUID": "940104d3a40284f46eef5e3bce458dde",
+            "FileName": "defaultpackage_assets_resourcesex_uis_skillicon.bundle"
+        },
+        {
+            "BundleGUID": "3f5868db1d7f43254c5291b9d9be887e",
+            "FileName": "defaultpackage_assets_resourcesex_uis_skillicon2.bundle"
+        },
+        {
+            "BundleGUID": "4bb4c44319340d24c44b52a9b3e98d21",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uiatlas.bundle"
+        },
+        {
+            "BundleGUID": "7a43198d9213088760dce1b8d6f62a82",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uiatlas2.bundle"
+        },
+        {
+            "BundleGUID": "88d74b339b2d474b4d3cd26385dac876",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uiatlas3.bundle"
+        },
+        {
+            "BundleGUID": "18a4cba7ab22089caa3388165b7cefe1",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uiatlas4.bundle"
+        },
+        {
+            "BundleGUID": "ed92d61ea13bf717ef093c2697ffe2ff",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uiatlas5.bundle"
+        },
+        {
+            "BundleGUID": "e9f54539353be9cd388e3c34da79f3b5",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uiatlas7.bundle"
+        },
+        {
+            "BundleGUID": "4920525c2205f12f125be4af37558552",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uigem.bundle"
+        },
+        {
+            "BundleGUID": "9dc8c86737d54d0a2f235082ff91e499",
+            "FileName": "defaultpackage_assets_resourcesex_uis_uirecharge.bundle"
+        },
+        {
+            "BundleGUID": "0c670a96c6b70bd4eaaffc9cee666a1d",
+            "FileName": "defaultpackage_assets_resourcesex_uisprites_common.bundle"
+        },
+        {
+            "BundleGUID": "b05d988bef77f0f451a509684a2e3004",
+            "FileName": "defaultpackage_assets_resourcesex_uisprites_halficon.bundle"
+        },
+        {
+            "BundleGUID": "41a2fd05425f91e619c70787a425c5c1",
+            "FileName": "defaultpackage_assets_resourcesex_uisprites_kunfu.bundle"
+        },
+        {
+            "BundleGUID": "5c0b2eb4863cfa321674c8e3afe1267e",
+            "FileName": "defaultpackage_assets_resourcesex_uisprites_mapbg.bundle"
+        },
+        {
+            "BundleGUID": "d1dcdd77300923eb8f2234626fe0cf58",
+            "FileName": "defaultpackage_assets_resourcesex_uisprites_uitex.bundle"
+        },
+        {
+            "BundleGUID": "83724cc692514d4e03ef704bdf33af33",
+            "FileName": "defaultpackage_share_assets_3rdparty_touchcontrolskit-lite_content_sprites.bundle"
+        },
+        {
+            "BundleGUID": "bd8b1bcf8edd57b613c41f2f83ad98a8",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffbleeding.bundle"
+        },
+        {
+            "BundleGUID": "f03e07ecbab11865f1728936b8644972",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffblind.bundle"
+        },
+        {
+            "BundleGUID": "b42efffbeef6298d35fba3f9c35e41f8",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffburning.bundle"
+        },
+        {
+            "BundleGUID": "696ca4d07482754958a2d821f600042f",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffdizzy.bundle"
+        },
+        {
+            "BundleGUID": "e69d125d5fde431f89723ac94a2f9468",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_bufffreeze.bundle"
+        },
+        {
+            "BundleGUID": "797d60cc574d2001d5ff9d5f1747929b",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_bufffrozen.bundle"
+        },
+        {
+            "BundleGUID": "74a4180d97af5b01851776802967070d",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffjoked.bundle"
+        },
+        {
+            "BundleGUID": "a393f6149e1ee0906b8a67c7f663c177",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_bufflosehit.bundle"
+        },
+        {
+            "BundleGUID": "2b78157713c460aa5bb2f5961134c50e",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffmess.bundle"
+        },
+        {
+            "BundleGUID": "76ea0583723a9600edd3b98e0a8468ac",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffparalysis.bundle"
+        },
+        {
+            "BundleGUID": "1f5cb1479a083cc958fc6f3a4d99a8ac",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffpointhole.bundle"
+        },
+        {
+            "BundleGUID": "6cee08a25036138cb907e195e2cfe62a",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffpoisoning.bundle"
+        },
+        {
+            "BundleGUID": "311bd48a2d908bd758679b7da5b11a29",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffsleep.bundle"
+        },
+        {
+            "BundleGUID": "00b9497601d91e5cd715e55cb39bc8f7",
+            "FileName": "defaultpackage_share_assets_data_fx_buff_buffweak.bundle"
+        },
+        {
+            "BundleGUID": "8e6bfa7f8694581b8253a462eca239df",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_bosstx_conjure.bundle"
+        },
+        {
+            "BundleGUID": "2ec644aa3d9045bd9fd80b8992a36799",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_common_chase.bundle"
+        },
+        {
+            "BundleGUID": "e5b1c9b2b70a254d239b87b30e5e292d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_common_common_hit.bundle"
+        },
+        {
+            "BundleGUID": "605da734024f4083b174b19f32716191",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_common_zhansha.bundle"
+        },
+        {
+            "BundleGUID": "75a3faa460f9aca1b066b83ab3663a3a",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_kunfufx_83001.bundle"
+        },
+        {
+            "BundleGUID": "7c04ac552aec0f94cf8e105d5af152c6",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_kunfufx_83002.bundle"
+        },
+        {
+            "BundleGUID": "c46fdd35f56298af9896aa7f2adf0ae5",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_kunfufx_83003.bundle"
+        },
+        {
+            "BundleGUID": "dc278e07eb59778a6015c64b50d15a0e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_kunfufx_83004.bundle"
+        },
+        {
+            "BundleGUID": "ec1301eb114a42ee0c40854cc0049403",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_kunfufx_83005.bundle"
+        },
+        {
+            "BundleGUID": "4d2061fe2f47a99d617f2660a1c6f93b",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao000_conjure.bundle"
+        },
+        {
+            "BundleGUID": "ee70a9bd616823af8b0acf21ec31b1a7",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao000_fly.bundle"
+        },
+        {
+            "BundleGUID": "f8be67a8ee87a0aca8f88a92009a374d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao000_hit.bundle"
+        },
+        {
+            "BundleGUID": "c7f3ec01c8317b5e083d2adf79b079bd",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao001_conjure.bundle"
+        },
+        {
+            "BundleGUID": "6ff2416da058fb795604178bca2de868",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao001_hit.bundle"
+        },
+        {
+            "BundleGUID": "36f3992255212dfbdc59430d902cd2f3",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao002_conjure.bundle"
+        },
+        {
+            "BundleGUID": "5822d411edc1558d25fccbdca0044fcd",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao002_hit.bundle"
+        },
+        {
+            "BundleGUID": "f5822b0702e77e56717613c9f7d6335d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao003_conjure.bundle"
+        },
+        {
+            "BundleGUID": "ae14369a5d41dbc349f20d0eec338715",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao003_fly.bundle"
+        },
+        {
+            "BundleGUID": "e58c536abeffa8040e8af04da32a8cec",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao003_gongji.bundle"
+        },
+        {
+            "BundleGUID": "8fed69635d0bc30fa93c7d8ddca6d497",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao003_hit.bundle"
+        },
+        {
+            "BundleGUID": "88223f3e0934b408b57cdee955734964",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao004_conjure.bundle"
+        },
+        {
+            "BundleGUID": "5840f34318b6392812c23df5e0e7acdc",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao004_hit.bundle"
+        },
+        {
+            "BundleGUID": "c323f3109a4396473446588c657412d2",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao005_conjure.bundle"
+        },
+        {
+            "BundleGUID": "cb8a5b62f4bed88009cb65d20aee4024",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao005_hit.bundle"
+        },
+        {
+            "BundleGUID": "7fd89eac3292fc2e8d704fcd79fc14eb",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao006_conjure.bundle"
+        },
+        {
+            "BundleGUID": "3e84d0f6c89e6ee2bddac55ffbd2114e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao006_gongji.bundle"
+        },
+        {
+            "BundleGUID": "99265516da2d37655eccb649d43b7402",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao006_hit.bundle"
+        },
+        {
+            "BundleGUID": "6dbc757d8d03982c77ee328a3c7e1872",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao006_hit2.bundle"
+        },
+        {
+            "BundleGUID": "b3f14a055c785b6b94ad3a77cdee020a",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao007_conjure.bundle"
+        },
+        {
+            "BundleGUID": "9549721c38e032ccbdaee4346b1400bb",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao007_hit.bundle"
+        },
+        {
+            "BundleGUID": "acacd7a8ffd9364699fa6d1e206dfb51",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao008_conjure.bundle"
+        },
+        {
+            "BundleGUID": "8b0711881127564e328b8b059a4413f1",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao008_hit.bundle"
+        },
+        {
+            "BundleGUID": "85230dd285240540342a281ccc0dbf41",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao009_conjure.bundle"
+        },
+        {
+            "BundleGUID": "c4246ae3b7a395cf438d79a896e08916",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao009_hit.bundle"
+        },
+        {
+            "BundleGUID": "ff711a3d6b84a201cd94b732e1c7881e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao010_conjure.bundle"
+        },
+        {
+            "BundleGUID": "9f816b1574e6bd7de9ac87e245f74d27",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao010_gongji.bundle"
+        },
+        {
+            "BundleGUID": "455a3fee8901de12b9e2eba349461a30",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao010_hit.bundle"
+        },
+        {
+            "BundleGUID": "c3d5689067a919f19d13316dd32f428e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao011_conjure.bundle"
+        },
+        {
+            "BundleGUID": "0ae91f47ab3211eb9656e5fcf883acb4",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao011_fly.bundle"
+        },
+        {
+            "BundleGUID": "5a741f1d41993f568bd70e0f793fdf19",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao011_hit.bundle"
+        },
+        {
+            "BundleGUID": "ef06bd4b333fdd530a449bbae6ebaa89",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao011_zhuida.bundle"
+        },
+        {
+            "BundleGUID": "b54273570f05a8722a2bcd5904390660",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao012_conjure.bundle"
+        },
+        {
+            "BundleGUID": "725320154e8e59c51f3c64fd64e613ea",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao012_hit.bundle"
+        },
+        {
+            "BundleGUID": "769e1f9301ed806805899d9e6496d987",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao013_conjure.bundle"
+        },
+        {
+            "BundleGUID": "1c43f9752f4a1a62594f954418c4f8bf",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao013_hit.bundle"
+        },
+        {
+            "BundleGUID": "756e299bad54a6735f9f18d519954e11",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao014_conjure.bundle"
+        },
+        {
+            "BundleGUID": "98ed2301be5074dac0051736244da938",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao014_gongji.bundle"
+        },
+        {
+            "BundleGUID": "68447c4dd19acbe11969e84e8dfec1a2",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao014_hit.bundle"
+        },
+        {
+            "BundleGUID": "ade0a1936011a7bd9cfbede03f5b4c29",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao015_conjure.bundle"
+        },
+        {
+            "BundleGUID": "3f9a0c50e3618403c75a2582c159fce3",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao015_hit.bundle"
+        },
+        {
+            "BundleGUID": "e40d6f90527858e84ed0ae13499ad97e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao016_conjure.bundle"
+        },
+        {
+            "BundleGUID": "5ee923425dc9d67b1f1378c33770d81e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao016_fly.bundle"
+        },
+        {
+            "BundleGUID": "e5cc9d3e28674e630aa8a2650cd15b36",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao016_hit.bundle"
+        },
+        {
+            "BundleGUID": "fdf9313f9526dc95b7314bc263b2fc61",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao017_conjure.bundle"
+        },
+        {
+            "BundleGUID": "94103c15722a2bd31f6e634a079ad2bd",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao017_gongji.bundle"
+        },
+        {
+            "BundleGUID": "6ea2e4b161a560f40e3bfe58bbdc1289",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao017_hit.bundle"
+        },
+        {
+            "BundleGUID": "1e19c8f29feeca68d28204f77429fed9",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao018_conjure.bundle"
+        },
+        {
+            "BundleGUID": "5dd6019f558af7026f005d3abd406af3",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao018_hit.bundle"
+        },
+        {
+            "BundleGUID": "3fbafaafaf03eee5e878e701794af098",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao019_conjure.bundle"
+        },
+        {
+            "BundleGUID": "cad97354d5d3582ee7191828e158814d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao019_gongji.bundle"
+        },
+        {
+            "BundleGUID": "88f6c66b36fc3eefaa5634dcb2c9b45f",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao019_hit.bundle"
+        },
+        {
+            "BundleGUID": "51d0768196b7e164c4f157e85a9c6dde",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao020_conjure.bundle"
+        },
+        {
+            "BundleGUID": "1218d30809e72e8079671f385636baa0",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao020_hit.bundle"
+        },
+        {
+            "BundleGUID": "5e51ba41d2879f4a914e0b97cbfd4436",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao021_conjure.bundle"
+        },
+        {
+            "BundleGUID": "bb1b1cc967c3257ba42e233e44ee4f85",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao021_gongji.bundle"
+        },
+        {
+            "BundleGUID": "f35d3289f34ad6680dc60a087d449c0d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao021_hit.bundle"
+        },
+        {
+            "BundleGUID": "b6a61af86a24cef8b59d12120f2ee7b2",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao021_hit2.bundle"
+        },
+        {
+            "BundleGUID": "856ffe830da705268c0e22261c44cda6",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao022_conjure.bundle"
+        },
+        {
+            "BundleGUID": "f33ba8a1392947a57ddb28da9bad04f0",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao022_gongji.bundle"
+        },
+        {
+            "BundleGUID": "f788df6f4e0cb4be1ebc3ef0866f8a8c",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao022_hit.bundle"
+        },
+        {
+            "BundleGUID": "1130bf72dd5f9ca282c3befd324ebd71",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao023_conjure.bundle"
+        },
+        {
+            "BundleGUID": "f73e0b94daba42a82a74bb64917282ba",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao023_hit.bundle"
+        },
+        {
+            "BundleGUID": "9e654805fb9a52d297ba69773cd48a5d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao024_conjure.bundle"
+        },
+        {
+            "BundleGUID": "475fc809608a083619997cce5d2d2388",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao024_gongji.bundle"
+        },
+        {
+            "BundleGUID": "de1cf7120fa6bf276ef23550a839b765",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao024_hit.bundle"
+        },
+        {
+            "BundleGUID": "c989e6cd130d8067fc1b4de360dab6d7",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao025_conjure.bundle"
+        },
+        {
+            "BundleGUID": "3dac5b6ceee2a78371cc11a5f2118716",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao025_fly.bundle"
+        },
+        {
+            "BundleGUID": "c6eb5bbec2a0f23a611f7cf7a4cba41e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao025_gongji_conjure.bundle"
+        },
+        {
+            "BundleGUID": "f8d9dd0d58b5e7e21c9bc8d973b0d952",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao025_gongji_fly.bundle"
+        },
+        {
+            "BundleGUID": "9d91ec12078d5ba5ced6790ecce576c8",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao025_gongji_hit.bundle"
+        },
+        {
+            "BundleGUID": "973cb95caaf5bf64a5aa971685c529c3",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao025_hit.bundle"
+        },
+        {
+            "BundleGUID": "a6aa261e00fd8ecc01b937b96f791174",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao025_zhuida_hit.bundle"
+        },
+        {
+            "BundleGUID": "1a597ed01681595c9ace21f6c34d3192",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao026_conjure.bundle"
+        },
+        {
+            "BundleGUID": "a892505500101273af7b76cf36997f65",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao026_gongji.bundle"
+        },
+        {
+            "BundleGUID": "bc696ecc0ef3a0277951fd738164a6ee",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao026_hit.bundle"
+        },
+        {
+            "BundleGUID": "ff1ec67bf1cecfc144ab7f0db0580c49",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao027_conjure.bundle"
+        },
+        {
+            "BundleGUID": "1c9a3148a0bf8529c127ad776356d342",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao027_hit.bundle"
+        },
+        {
+            "BundleGUID": "96be32d21448623f9dcb2d5f6ca843b7",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao028_conjure.bundle"
+        },
+        {
+            "BundleGUID": "8aac6a65f204a849bf92b21e0de7d38f",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao028_fly.bundle"
+        },
+        {
+            "BundleGUID": "88ccafa73881fdaa34bcdd07d567fc83",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao028_hit.bundle"
+        },
+        {
+            "BundleGUID": "e00ccd93fe55dafd3a3d3a91783ddd9b",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao029_conjure.bundle"
+        },
+        {
+            "BundleGUID": "d97a29d527c2b63921ea2b765fffa03e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao029_hit.bundle"
+        },
+        {
+            "BundleGUID": "98806c59d3c7f6d09fd728790529f466",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao030_conjure.bundle"
+        },
+        {
+            "BundleGUID": "d187784084922c0cf45748838df681fe",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao030_hit.bundle"
+        },
+        {
+            "BundleGUID": "ba97709f05dbe75e15a2353fe24a5b79",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao031_conjure.bundle"
+        },
+        {
+            "BundleGUID": "8f57ee26d0e29f0bfcd17f3fb701f278",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao031_hit.bundle"
+        },
+        {
+            "BundleGUID": "4d4362525871a47d3b26e10cdad8d293",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao032_conjure.bundle"
+        },
+        {
+            "BundleGUID": "a0c90c580d1aa124252c76d9b98640f3",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao032_hit.bundle"
+        },
+        {
+            "BundleGUID": "beea136b4d2cc0b92e668340e4bf5b3e",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao033_conjure.bundle"
+        },
+        {
+            "BundleGUID": "69fbae2e76dcbca59dd29be51dc8f7d7",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao033_hit.bundle"
+        },
+        {
+            "BundleGUID": "3ab89d1487415360459d1f9b88758b26",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao034_conjure.bundle"
+        },
+        {
+            "BundleGUID": "2a5c5f3c78f519f8e97646dfefada68a",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao034_fly.bundle"
+        },
+        {
+            "BundleGUID": "1f6bfa993dbe82fc1fe304055c5a5f07",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao034_hit.bundle"
+        },
+        {
+            "BundleGUID": "593cb76e545138631103c7fbf0b7acef",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao035_conjure.bundle"
+        },
+        {
+            "BundleGUID": "e7a98ebfed12d03c34df970937213fc3",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao035_hit.bundle"
+        },
+        {
+            "BundleGUID": "1b512423aae9d9501385284c9178a60d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao036_conjure.bundle"
+        },
+        {
+            "BundleGUID": "704cc87888e4d8e674f0fc9e453d9903",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao036_hit.bundle"
+        },
+        {
+            "BundleGUID": "25ede7f1fcf7bd8a02be5fa6eeb035ba",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao037_conjure.bundle"
+        },
+        {
+            "BundleGUID": "aab02a5359bae1b5fb98231d52c6c2c5",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao038_conjure.bundle"
+        },
+        {
+            "BundleGUID": "ee268f1f60681d468fb7012f63680c9a",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao039_loop.bundle"
+        },
+        {
+            "BundleGUID": "4b27ff8a1f3a58174f93a54cdcc8eb83",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao040_conjure.bundle"
+        },
+        {
+            "BundleGUID": "824e18153c19fb95cfbf7ffc42bfe57d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao040_fly.bundle"
+        },
+        {
+            "BundleGUID": "f3663a695a4fd909ad06727ae5014cfa",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao040_loop.bundle"
+        },
+        {
+            "BundleGUID": "e6f61cc1ce1e6390689a0fec883873fc",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao041_conjure.bundle"
+        },
+        {
+            "BundleGUID": "4cd0a6af0b011a041387da508aad31a9",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao042_conjure.bundle"
+        },
+        {
+            "BundleGUID": "d2825ef5b6229b44e84e173b1b31e078",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao043_conjure.bundle"
+        },
+        {
+            "BundleGUID": "07f996603eecab0c4e864f1f70a0d763",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao044_conjure.bundle"
+        },
+        {
+            "BundleGUID": "f5ad8c44ddc6caa6219737ef08cbe743",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao044_hit.bundle"
+        },
+        {
+            "BundleGUID": "c0c1936b70ef61a0698c6144c09312a2",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao045_hit.bundle"
+        },
+        {
+            "BundleGUID": "bf89fc3b946a07c872e9ba539baa86f8",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao045_loop.bundle"
+        },
+        {
+            "BundleGUID": "8a21f4d29f0b68262d429baf126f4e70",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao046_conjure.bundle"
+        },
+        {
+            "BundleGUID": "3d64addeafe2232757b2a26538e65bc4",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao046_hit.bundle"
+        },
+        {
+            "BundleGUID": "c5c13f3c07691fa89a4ec93dd2a3f317",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao062_conjure.bundle"
+        },
+        {
+            "BundleGUID": "ccf2de7f0375b9e379eda0d2641356bf",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao063_conjure.bundle"
+        },
+        {
+            "BundleGUID": "66e7880c1732f8ec2d069199ec5cf163",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao063_fly.bundle"
+        },
+        {
+            "BundleGUID": "53f5b6b006a5406749055a531ab74d58",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao063_hit.bundle"
+        },
+        {
+            "BundleGUID": "23e2141ee6e618823a54b8e30ada4421",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao063_loop.bundle"
+        },
+        {
+            "BundleGUID": "594b326b065f84dcbab83dccb6aa4443",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao065_conjure.bundle"
+        },
+        {
+            "BundleGUID": "c5970f0ff1d1bddf105cb29d385713cc",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao065_hit.bundle"
+        },
+        {
+            "BundleGUID": "61e9e012bf3ca92339dd9901e8d75505",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao065_hit1.bundle"
+        },
+        {
+            "BundleGUID": "125496d0b8f4a3cb113c81d452cf6a7c",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao065_hit2.bundle"
+        },
+        {
+            "BundleGUID": "c76dd6edf629447d0e5da8becd4ea98f",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao065_hit3.bundle"
+        },
+        {
+            "BundleGUID": "d9203bc2dd4059a22ac00a65b0a7a6ab",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao065_hit4.bundle"
+        },
+        {
+            "BundleGUID": "df830570911e5dfcfa106a6f788cc060",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao065_loop.bundle"
+        },
+        {
+            "BundleGUID": "f5255c3d12f820db54b8465e4f8a26c7",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao066_aoyi_1.bundle"
+        },
+        {
+            "BundleGUID": "ed8e31b2e0152a22fb41965446b20c1b",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao066_hit_1.bundle"
+        },
+        {
+            "BundleGUID": "f37075db3deb5dafa65c2d15592d8026",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao066_role_loop.bundle"
+        },
+        {
+            "BundleGUID": "460f16ec97fd0804925587c73dea292f",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao066_zhuida_1.bundle"
+        },
+        {
+            "BundleGUID": "63d023e6437c09fb9c15daa0b0564375",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao067_aoyi_1.bundle"
+        },
+        {
+            "BundleGUID": "215a7ba5fbba723425cc94e050b6b9d2",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao067_hit_1.bundle"
+        },
+        {
+            "BundleGUID": "032f1c3b47dc3c3f800aaa3a2dcf5833",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao067_role_loop.bundle"
+        },
+        {
+            "BundleGUID": "809ce1cba7bcf612e8193b4d34052d8a",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao069_aoyi.bundle"
+        },
+        {
+            "BundleGUID": "6927ddda052cfc9a846734692dded9da",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao069_attack.bundle"
+        },
+        {
+            "BundleGUID": "043ab7d929bfb3530d041fc0a442a058",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao069_body.bundle"
+        },
+        {
+            "BundleGUID": "09c034d243c461e8a17f0c11162e7bd7",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao069_hit.bundle"
+        },
+        {
+            "BundleGUID": "f3dd4d729ddb08fed9fcf372ee3aad4b",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao070_aoyi.bundle"
+        },
+        {
+            "BundleGUID": "423197ab4c5380f13c7f6dc9ba61aec8",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao070_attack.bundle"
+        },
+        {
+            "BundleGUID": "67f7dda17294438d4d7488b4310ca597",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao070_body.bundle"
+        },
+        {
+            "BundleGUID": "a9b561fc5a57180829462052264c3714",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao070_zhuida.bundle"
+        },
+        {
+            "BundleGUID": "06b8f2615d56aa5d87674443f1f085e0",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_gongji_2_conjure.bundle"
+        },
+        {
+            "BundleGUID": "7e5ab74aeba693cf9b4d90e12e8674ae",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_gongji_3_conjure.bundle"
+        },
+        {
+            "BundleGUID": "55ac1283d46361fc5cbd96b9f89c77d3",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_gongji_4_conjure.bundle"
+        },
+        {
+            "BundleGUID": "a5ccd3b9cf7b992b8028044354453c53",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_gongji_5_conjure.bundle"
+        },
+        {
+            "BundleGUID": "e7c97f83b1bde04c98b0a2b360515f38",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_gongji_5_hit.bundle"
+        },
+        {
+            "BundleGUID": "df2530c11af751e20567ab2f3777e284",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_gongji_6_conjure.bundle"
+        },
+        {
+            "BundleGUID": "e39d2e63d25756a9f288175e73a4c8e6",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_gongji_6_hit.bundle"
+        },
+        {
+            "BundleGUID": "bcc6288d616300c26a444fa5940a1106",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_1_conjure.bundle"
+        },
+        {
+            "BundleGUID": "46fe2823dd4327db8c862daf9668d1b4",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_1_hit.bundle"
+        },
+        {
+            "BundleGUID": "79f573bb983c773c7d89f4725528120f",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_2_conjure.bundle"
+        },
+        {
+            "BundleGUID": "6e080020f6829aa56079fdea06c4fd51",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_2_fly.bundle"
+        },
+        {
+            "BundleGUID": "fac80d5b7df1b2ee2c354b650716de7d",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_2_hit.bundle"
+        },
+        {
+            "BundleGUID": "67838ad69eb1d9220ddd644527cbc91a",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_3_conjure.bundle"
+        },
+        {
+            "BundleGUID": "15265d96ce3d357198a29ad46abbd431",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_4_conjure.bundle"
+        },
+        {
+            "BundleGUID": "f0771e3919ec2bb42581b96df4c1a63c",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_4_hit.bundle"
+        },
+        {
+            "BundleGUID": "1a4366a2096b235adfeb6750623ca6c6",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_5_conjure.bundle"
+        },
+        {
+            "BundleGUID": "c76453cd1dfb5ab0afdfc3f1e9eacac7",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_5_hit.bundle"
+        },
+        {
+            "BundleGUID": "957495facc840e08cc7511bdfbff0821",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_6_conjure.bundle"
+        },
+        {
+            "BundleGUID": "dd79ade2155a3a27fef6c47ea8092c6a",
+            "FileName": "defaultpackage_share_assets_data_fx_jntexiao_texiao_zhujue_jineng_6_hit.bundle"
+        },
+        {
+            "BundleGUID": "84491c23fdcfcdeedde79d18440f224b",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_bluefire.bundle"
+        },
+        {
+            "BundleGUID": "ad34ee4847bed6793bdec6703f4b1953",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_bluelight.bundle"
+        },
+        {
+            "BundleGUID": "cb3d13831df8ee5fd32219a7c5e9bf4a",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_choosetgt.bundle"
+        },
+        {
+            "BundleGUID": "0e9e8b2aedfbc24c8df1292edc217712",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_chuansongzhen.bundle"
+        },
+        {
+            "BundleGUID": "d63ef86fe59fdd180ba7a2e4d9e4d8a2",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_dazuo.bundle"
+        },
+        {
+            "BundleGUID": "c1922fc2860902053508aa51c3815cf5",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_dianji.bundle"
+        },
+        {
+            "BundleGUID": "676996991657ec7692298759e0f3981b",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_feng.bundle"
+        },
+        {
+            "BundleGUID": "891c5c66298f3c359289daf1feaad4cc",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_fengyin.bundle"
+        },
+        {
+            "BundleGUID": "ae2a3b944afbbdc13dc7676ea34c9f67",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_firering.bundle"
+        },
+        {
+            "BundleGUID": "658a74e46552335ff7e389e830572869",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_flash.bundle"
+        },
+        {
+            "BundleGUID": "84061b0f8db1cc4fafe73ed3a1bfe773",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_flower.bundle"
+        },
+        {
+            "BundleGUID": "30bf8ca9f63d33339d7f4bb363173fe5",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_loopbossfx.bundle"
+        },
+        {
+            "BundleGUID": "e8b7a1a033960c0ebe13ebea2d03b14a",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_randombuff.bundle"
+        },
+        {
+            "BundleGUID": "0317e46d6c5d8e207aee1b220955c733",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_red.bundle"
+        },
+        {
+            "BundleGUID": "68a7a81e2edfb366462048e8f2c19b60",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_taskcomplete.bundle"
+        },
+        {
+            "BundleGUID": "7dc73c4fc8d2094252005bd29a5e42d3",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_tasknocomplete.bundle"
+        },
+        {
+            "BundleGUID": "492279bfe0bba724b6a79069729b5ec7",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_tiaoyuedian.bundle"
+        },
+        {
+            "BundleGUID": "aedc22b823350c0004cffaea7cd51048",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_wind.bundle"
+        },
+        {
+            "BundleGUID": "878ccc24befe9470bc653416e041f2bf",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_xingguang.bundle"
+        },
+        {
+            "BundleGUID": "406323987efed07ec0eb148badb192a9",
+            "FileName": "defaultpackage_share_assets_data_fx_texiao_xixingdafa.bundle"
+        },
+        {
+            "BundleGUID": "58ae085f40bff4608ab726267fc5ce7b",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_bling.bundle"
+        },
+        {
+            "BundleGUID": "c8c86afc32ad0685d4d042adf32e85fc",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_castskill.bundle"
+        },
+        {
+            "BundleGUID": "93827a6e7887e6f46e07ddf4ad952779",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_danlu1.bundle"
+        },
+        {
+            "BundleGUID": "b1fd6be6b3f3fd4fb2eabbf37f9a82e6",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_danlu2.bundle"
+        },
+        {
+            "BundleGUID": "cbb950d9d672acb5e7a71e966b81de47",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_dice.bundle"
+        },
+        {
+            "BundleGUID": "e33ea909ad450be7c4ef355eda54b243",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_downarray.bundle"
+        },
+        {
+            "BundleGUID": "49bccddd937abe8db847ce09a7a80c49",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_enhance.bundle"
+        },
+        {
+            "BundleGUID": "0ae799fffa27c4186c34f2f348e36f71",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_enroll.bundle"
+        },
+        {
+            "BundleGUID": "dee722d51823e72d9a85c9b9de84516c",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_equipcolor.bundle"
+        },
+        {
+            "BundleGUID": "be423c8978e95b50666e79c3aa642b38",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_equiporange.bundle"
+        },
+        {
+            "BundleGUID": "4055cd895f35427a93feff9b8fcb1b4e",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_equipred.bundle"
+        },
+        {
+            "BundleGUID": "67efd7d6905225b20353838400c67dca",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_firstrecharge.bundle"
+        },
+        {
+            "BundleGUID": "204de808760f692575d7913171940575",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_fourtfx.bundle"
+        },
+        {
+            "BundleGUID": "d37236dabf04a18c7f50a8fcc574205f",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_guide.bundle"
+        },
+        {
+            "BundleGUID": "e3a04ad9afbd995e0674d6878ccc5433",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_inherit.bundle"
+        },
+        {
+            "BundleGUID": "e37335e3d237c68943c8a2239b798f47",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie1.bundle"
+        },
+        {
+            "BundleGUID": "4dc7c932cb73c536cfebcb9fe509eb6d",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie2.bundle"
+        },
+        {
+            "BundleGUID": "7162e4ae548c1f930fbe14b055d9d0b5",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie3.bundle"
+        },
+        {
+            "BundleGUID": "551c864eaa50cc766ea763985f583c30",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie4.bundle"
+        },
+        {
+            "BundleGUID": "4b3925914d5f8de80ed07d5c7bcad762",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie5.bundle"
+        },
+        {
+            "BundleGUID": "49e761a6015608ca6dab08d2ba23f8ea",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie6.bundle"
+        },
+        {
+            "BundleGUID": "66142c209b4c9f40a0295952b31232ee",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie7.bundle"
+        },
+        {
+            "BundleGUID": "88276abf419c03115dbe874723bd2d16",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie8.bundle"
+        },
+        {
+            "BundleGUID": "f497d2bbf05071b387b47afb1bca32ff",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingjie9.bundle"
+        },
+        {
+            "BundleGUID": "d95195d357457199909798dadbd99690",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_jingxibox_loop.bundle"
+        },
+        {
+            "BundleGUID": "14fa2abdef962e6afcb009af31685f5d",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_levelup.bundle"
+        },
+        {
+            "BundleGUID": "fbd29f7882ffa597cbd1aa2d18bb03f5",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_online.bundle"
+        },
+        {
+            "BundleGUID": "ac580f1df64cbd5a2d00432b30934f21",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_rongzhu.bundle"
+        },
+        {
+            "BundleGUID": "edd97efcc58be598778d57a5db5132a9",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_seal.bundle"
+        },
+        {
+            "BundleGUID": "8d7875a334023f7cecac5da7257305d0",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_selectitem.bundle"
+        },
+        {
+            "BundleGUID": "12c702a1fc0f23707a456b29f81851e4",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_selectpos.bundle"
+        },
+        {
+            "BundleGUID": "f9d06a812f25053b332b6e85934e7605",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_selectrole.bundle"
+        },
+        {
+            "BundleGUID": "860859035a02d7edf5e6fe4cc3f42fb8",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_shenghua.bundle"
+        },
+        {
+            "BundleGUID": "9fd3c8a2fd73cea63be83bfce20bf1cb",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_shensuccess.bundle"
+        },
+        {
+            "BundleGUID": "ecaee6df2392fddb3fad948b5ee054b5",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_taskcompletetip.bundle"
+        },
+        {
+            "BundleGUID": "325ccb625ceae7bf2ee0cee951544dff",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_treasurebox1.bundle"
+        },
+        {
+            "BundleGUID": "636c0e807e9292b98df51a953dae1f33",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_treasurebox2.bundle"
+        },
+        {
+            "BundleGUID": "8c979148ad76f40038095fadd82eaf91",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_tunshifx.bundle"
+        },
+        {
+            "BundleGUID": "b4aa2a8f74ac4d62391eb5bfcdc8a0dc",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_uicombo.bundle"
+        },
+        {
+            "BundleGUID": "aef23f955d91f1896f1e8894d93edcee",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_xilianfx.bundle"
+        },
+        {
+            "BundleGUID": "11d7230d39c2ca901f73826261588631",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_xvewei_lv1.bundle"
+        },
+        {
+            "BundleGUID": "0f0ba09eb3ff0c79837c031d2318cdd3",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_xvewei_lv2.bundle"
+        },
+        {
+            "BundleGUID": "c2bf2ed465211e89a0e439dbb5a49ee1",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_xvewei_lv3.bundle"
+        },
+        {
+            "BundleGUID": "bd7f9d3ea1e83fcce529cb22af550d81",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yaodao1.bundle"
+        },
+        {
+            "BundleGUID": "2e379bdd7999ae498ba1fb24a864919d",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yaodao2.bundle"
+        },
+        {
+            "BundleGUID": "40c231761a1f299f4d43688fa28f7102",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yaodao3.bundle"
+        },
+        {
+            "BundleGUID": "a04bb2be5f8449934cb5ea2e4369e3bb",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yaodao4.bundle"
+        },
+        {
+            "BundleGUID": "4e437a250680f14829c6e47c12dc2572",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yaodao5.bundle"
+        },
+        {
+            "BundleGUID": "2d50e98ec8ae26f8ef52b821d9efa548",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yupei1.bundle"
+        },
+        {
+            "BundleGUID": "8c1d58861682c4442623b851a5956810",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yupei2.bundle"
+        },
+        {
+            "BundleGUID": "fd1d258f4335d572f71fdeb629bc56dd",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yupei3.bundle"
+        },
+        {
+            "BundleGUID": "d879258086607ff65b54edf5cca11e1d",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yupei4.bundle"
+        },
+        {
+            "BundleGUID": "cf33f54a8e08e6448a41ecd11858fcf4",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yupei5.bundle"
+        },
+        {
+            "BundleGUID": "db00f148a7a21aee958e479ad5de305c",
+            "FileName": "defaultpackage_share_assets_data_fx_uitexiao_yupei6.bundle"
+        },
+        {
+            "BundleGUID": "eedfa2e8b474b68aed3b1acfa0cbece9",
+            "FileName": "defaultpackage_share_assets_data_map_map_1.bundle"
+        },
+        {
+            "BundleGUID": "39a7281777a3f67943bb606823c7c72e",
+            "FileName": "defaultpackage_share_assets_data_map_map_10.bundle"
+        },
+        {
+            "BundleGUID": "94d442be006260a3458e8894a7496fba",
+            "FileName": "defaultpackage_share_assets_data_map_map_101.bundle"
+        },
+        {
+            "BundleGUID": "e582f8939358b37485ba201901e484ab",
+            "FileName": "defaultpackage_share_assets_data_map_map_102.bundle"
+        },
+        {
+            "BundleGUID": "6f764b9ff13c32e860d9b1e8ed4b039f",
+            "FileName": "defaultpackage_share_assets_data_map_map_103.bundle"
+        },
+        {
+            "BundleGUID": "44a01fa6aca4aed20abe13146b7942dc",
+            "FileName": "defaultpackage_share_assets_data_map_map_104.bundle"
+        },
+        {
+            "BundleGUID": "11dd9a0024cec659fcf52b05d1144139",
+            "FileName": "defaultpackage_share_assets_data_map_map_105.bundle"
+        },
+        {
+            "BundleGUID": "30b28835d40c86d7ab9a5e8d0eb001d1",
+            "FileName": "defaultpackage_share_assets_data_map_map_106.bundle"
+        },
+        {
+            "BundleGUID": "5e3b25704c3413da282240918e6646e8",
+            "FileName": "defaultpackage_share_assets_data_map_map_107.bundle"
+        },
+        {
+            "BundleGUID": "0e74f765871272b713a6622da9f4a10d",
+            "FileName": "defaultpackage_share_assets_data_map_map_108.bundle"
+        },
+        {
+            "BundleGUID": "289d4826beba88afe9cf242b69ba35de",
+            "FileName": "defaultpackage_share_assets_data_map_map_109.bundle"
+        },
+        {
+            "BundleGUID": "77d6a81911d0b425bbcbc7780af21be3",
+            "FileName": "defaultpackage_share_assets_data_map_map_10_1.bundle"
+        },
+        {
+            "BundleGUID": "f768898a5e80f5370e771d9de4cdaf36",
+            "FileName": "defaultpackage_share_assets_data_map_map_11.bundle"
+        },
+        {
+            "BundleGUID": "814de745588f5478e0e14f926959b043",
+            "FileName": "defaultpackage_share_assets_data_map_map_12.bundle"
+        },
+        {
+            "BundleGUID": "d50e48f7d6bba300f7f1bf7cd21bd12d",
+            "FileName": "defaultpackage_share_assets_data_map_map_13.bundle"
+        },
+        {
+            "BundleGUID": "8d7ec1a05fd3ae1f137febbb1fe711ad",
+            "FileName": "defaultpackage_share_assets_data_map_map_13_1.bundle"
+        },
+        {
+            "BundleGUID": "aec49daa1f133684078ba83476d2f147",
+            "FileName": "defaultpackage_share_assets_data_map_map_14.bundle"
+        },
+        {
+            "BundleGUID": "b44146b26d7476ef3769aa5400c3f4bf",
+            "FileName": "defaultpackage_share_assets_data_map_map_14_1.bundle"
+        },
+        {
+            "BundleGUID": "011497b954be9cc2d7dbf92b6e1fd26f",
+            "FileName": "defaultpackage_share_assets_data_map_map_14_2.bundle"
+        },
+        {
+            "BundleGUID": "4c1004e86fc1f23a508f997d6a9675c5",
+            "FileName": "defaultpackage_share_assets_data_map_map_15.bundle"
+        },
+        {
+            "BundleGUID": "ea6d3a0a59db81a05c0b60be845983c1",
+            "FileName": "defaultpackage_share_assets_data_map_map_15_1.bundle"
+        },
+        {
+            "BundleGUID": "172d4eca0afb18d20cc8e6c3ef7782c2",
+            "FileName": "defaultpackage_share_assets_data_map_map_16.bundle"
+        },
+        {
+            "BundleGUID": "b98c82c943e5a267ae160e7c7d5886bd",
+            "FileName": "defaultpackage_share_assets_data_map_map_17.bundle"
+        },
+        {
+            "BundleGUID": "e4448c022904bbd230b90ed1ada5eb50",
+            "FileName": "defaultpackage_share_assets_data_map_map_17_1.bundle"
+        },
+        {
+            "BundleGUID": "4999b5b2feb873cee441114071ed7082",
+            "FileName": "defaultpackage_share_assets_data_map_map_18.bundle"
+        },
+        {
+            "BundleGUID": "dafcfb6171070d5d6fbc62942be6e16c",
+            "FileName": "defaultpackage_share_assets_data_map_map_19.bundle"
+        },
+        {
+            "BundleGUID": "ccf4d8980c211578cacd6679e55df2a8",
+            "FileName": "defaultpackage_share_assets_data_map_map_19_1.bundle"
+        },
+        {
+            "BundleGUID": "d15d01c575ca4c9d6e3b4cf80fa9e188",
+            "FileName": "defaultpackage_share_assets_data_map_map_19_2.bundle"
+        },
+        {
+            "BundleGUID": "a584094f69c38a5216f7e04d32102758",
+            "FileName": "defaultpackage_share_assets_data_map_map_19_3.bundle"
+        },
+        {
+            "BundleGUID": "b40e900afbd1376f027a3c6e1844645e",
+            "FileName": "defaultpackage_share_assets_data_map_map_1_1.bundle"
+        },
+        {
+            "BundleGUID": "589a4c10b5308e721d02680e4aa6d868",
+            "FileName": "defaultpackage_share_assets_data_map_map_1_2.bundle"
+        },
+        {
+            "BundleGUID": "9f8b35d478b2fd22f993a4edb3a41cdf",
+            "FileName": "defaultpackage_share_assets_data_map_map_1_3.bundle"
+        },
+        {
+            "BundleGUID": "5a8374477ae70bd22b71cdb1af2ff0dd",
+            "FileName": "defaultpackage_share_assets_data_map_map_1_4.bundle"
+        },
+        {
+            "BundleGUID": "b2e6d3d4b9c337c8b6425a89b233f0cd",
+            "FileName": "defaultpackage_share_assets_data_map_map_2.bundle"
+        },
+        {
+            "BundleGUID": "7b22793eb3e5cc2150bf4250442c3ad0",
+            "FileName": "defaultpackage_share_assets_data_map_map_20.bundle"
+        },
+        {
+            "BundleGUID": "59adab816f21d0cb3e19205874663728",
+            "FileName": "defaultpackage_share_assets_data_map_map_201.bundle"
+        },
+        {
+            "BundleGUID": "8ef606be15397a4201df38bb49226cec",
+            "FileName": "defaultpackage_share_assets_data_map_map_202.bundle"
+        },
+        {
+            "BundleGUID": "6ff704f71591c58f035e412337312365",
+            "FileName": "defaultpackage_share_assets_data_map_map_203.bundle"
+        },
+        {
+            "BundleGUID": "55413d94a0fb18bbb8a68044e88771f7",
+            "FileName": "defaultpackage_share_assets_data_map_map_204.bundle"
+        },
+        {
+            "BundleGUID": "edf9e2c322ee53314540b50a0e6dfb57",
+            "FileName": "defaultpackage_share_assets_data_map_map_205.bundle"
+        },
+        {
+            "BundleGUID": "a9f251708a8cee786da670d8e9d2fff3",
+            "FileName": "defaultpackage_share_assets_data_map_map_206.bundle"
+        },
+        {
+            "BundleGUID": "aa1482e4f2152263a61aa815f32f5122",
+            "FileName": "defaultpackage_share_assets_data_map_map_207.bundle"
+        },
+        {
+            "BundleGUID": "4feafbe486003c40405513449b2101aa",
+            "FileName": "defaultpackage_share_assets_data_map_map_208.bundle"
+        },
+        {
+            "BundleGUID": "2bb5f752101f5d1e8a0262d7ecb6c798",
+            "FileName": "defaultpackage_share_assets_data_map_map_209.bundle"
+        },
+        {
+            "BundleGUID": "0ef6e721bd2be010f21d845c445070cf",
+            "FileName": "defaultpackage_share_assets_data_map_map_210.bundle"
+        },
+        {
+            "BundleGUID": "0a9618c50f116e9a862ecbba649c0791",
+            "FileName": "defaultpackage_share_assets_data_map_map_3.bundle"
+        },
+        {
+            "BundleGUID": "0c2bb0dc329e4694288ddaadecb53e0e",
+            "FileName": "defaultpackage_share_assets_data_map_map_309.bundle"
+        },
+        {
+            "BundleGUID": "fdd939907237be8ab13b0e4887586339",
+            "FileName": "defaultpackage_share_assets_data_map_map_310.bundle"
+        },
+        {
+            "BundleGUID": "b8013fee6eb1c4fee922f71028d6bd05",
+            "FileName": "defaultpackage_share_assets_data_map_map_312.bundle"
+        },
+        {
+            "BundleGUID": "a94bcb2d0f1068683caf7a6934279e93",
+            "FileName": "defaultpackage_share_assets_data_map_map_315.bundle"
+        },
+        {
+            "BundleGUID": "fd9bf8b896a98a369e9b2113f461ec6e",
+            "FileName": "defaultpackage_share_assets_data_map_map_318.bundle"
+        },
+        {
+            "BundleGUID": "60b284aa85f8eccb9080deb992f7d9a1",
+            "FileName": "defaultpackage_share_assets_data_map_map_3_1.bundle"
+        },
+        {
+            "BundleGUID": "7f3c9353b73618e8e6981199d849f644",
+            "FileName": "defaultpackage_share_assets_data_map_map_3_2.bundle"
+        },
+        {
+            "BundleGUID": "fc0ae79523618c00bff27418aa60b60c",
+            "FileName": "defaultpackage_share_assets_data_map_map_3_3.bundle"
+        },
+        {
+            "BundleGUID": "62ca63b4b7ff668d322101cd8f4f52db",
+            "FileName": "defaultpackage_share_assets_data_map_map_4.bundle"
+        },
+        {
+            "BundleGUID": "0635a21d70535d1e0a3f8320474b4953",
+            "FileName": "defaultpackage_share_assets_data_map_map_400.bundle"
+        },
+        {
+            "BundleGUID": "f41f94d98bf72d4ee677749686f8443e",
+            "FileName": "defaultpackage_share_assets_data_map_map_401.bundle"
+        },
+        {
+            "BundleGUID": "6eca7a710f0200342ee0ab1948d499ac",
+            "FileName": "defaultpackage_share_assets_data_map_map_402.bundle"
+        },
+        {
+            "BundleGUID": "748749a50c501de6830948ea469e18f3",
+            "FileName": "defaultpackage_share_assets_data_map_map_403.bundle"
+        },
+        {
+            "BundleGUID": "22e020d75ee1fe1fc71746e5ebbc37b0",
+            "FileName": "defaultpackage_share_assets_data_map_map_404.bundle"
+        },
+        {
+            "BundleGUID": "84ba9e102fb88c9aab2f3d39a91da278",
+            "FileName": "defaultpackage_share_assets_data_map_map_405.bundle"
+        },
+        {
+            "BundleGUID": "6e4d956041f8c2e62636fe53e7ed5218",
+            "FileName": "defaultpackage_share_assets_data_map_map_406.bundle"
+        },
+        {
+            "BundleGUID": "ec369894ea7b0bbc44117265b8c94f97",
+            "FileName": "defaultpackage_share_assets_data_map_map_4_1.bundle"
+        },
+        {
+            "BundleGUID": "25cfb5c047c96f2ea281359b1c84e544",
+            "FileName": "defaultpackage_share_assets_data_map_map_5.bundle"
+        },
+        {
+            "BundleGUID": "db1454506f59845e25c4610945de2bae",
+            "FileName": "defaultpackage_share_assets_data_map_map_6.bundle"
+        },
+        {
+            "BundleGUID": "59a949c31346f5260e481896640d98df",
+            "FileName": "defaultpackage_share_assets_data_map_map_7.bundle"
+        },
+        {
+            "BundleGUID": "618b8218c3a460f5cf9e785d01096be7",
+            "FileName": "defaultpackage_share_assets_data_map_map_7_1.bundle"
+        },
+        {
+            "BundleGUID": "5da44c7ebe7f339947b7597f57c26b18",
+            "FileName": "defaultpackage_share_assets_data_map_map_8.bundle"
+        },
+        {
+            "BundleGUID": "9d98f7e747041174132094136a7110f2",
+            "FileName": "defaultpackage_share_assets_data_map_map_8_1.bundle"
+        },
+        {
+            "BundleGUID": "75d7a5bf90a435fc9cb44e9e2d55ed44",
+            "FileName": "defaultpackage_share_assets_data_map_map_8_2.bundle"
+        },
+        {
+            "BundleGUID": "e5a73dd0271259ff6900938d96878af7",
+            "FileName": "defaultpackage_share_assets_data_map_map_9.bundle"
+        },
+        {
+            "BundleGUID": "0eb10ef54317169bfb486a3faf0ce333",
+            "FileName": "defaultpackage_share_assets_data_map_map_9_1.bundle"
+        },
+        {
+            "BundleGUID": "0dcce307864f56ee5ac50a084159b5a7",
+            "FileName": "defaultpackage_share_assets_resources.bundle"
+        },
+        {
+            "BundleGUID": "fb72f87c11fd1979c4c0c42e295e195d",
+            "FileName": "defaultpackage_share_assets_resources_taptap.bundle"
+        },
+        {
+            "BundleGUID": "aad61ebf20c9c452ca4b53141d145dac",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_headicon.bundle"
+        },
+        {
+            "BundleGUID": "d5191b50d7e9c9a5351f6fbce23e9a6b",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_kuangshi.bundle"
+        },
+        {
+            "BundleGUID": "cb48a5fe2d6b6cd7f78636cdc62df3dc",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_uiatlas.bundle"
+        },
+        {
+            "BundleGUID": "c6c00c3acb5bb596e8e0bfc69af5fb51",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_uiatlas2.bundle"
+        },
+        {
+            "BundleGUID": "5482c74a79917e76cb30f9a765b4ea6f",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_uiatlas3.bundle"
+        },
+        {
+            "BundleGUID": "101bc4925ca64878c922140e1ee6d4ab",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_uiatlas4.bundle"
+        },
+        {
+            "BundleGUID": "3ecf23dcbe7b767990244dd490161cb9",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_uiatlas5.bundle"
+        },
+        {
+            "BundleGUID": "de40a63801fb1bbfbca329c3df0210e0",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_uiatlas6.bundle"
+        },
+        {
+            "BundleGUID": "49fb9cd4d3f13a3187a19b6e2f07aacc",
+            "FileName": "defaultpackage_share_assets_resourcesui_uis_uirecharge.bundle"
+        },
+        {
+            "BundleGUID": "9f1d56f560d2491426ddd9510954b808",
+            "FileName": "defaultpackage_share_assets_resourcesui_uitexture.bundle"
+        },
+        {
+            "BundleGUID": "fde416a212dd877eb6a4336280687d82",
+            "FileName": "defaultpackage_share_assets_scripts_hotupdate_3rdparty_emoji_output.bundle"
+        },
+        {
+            "BundleGUID": "6319a863d06f5df29034c2a2a47f853e",
+            "FileName": "defaultpackage_share_assets_scripts_hotupdate_3rdparty_superscrollview_demo_texture_button.bundle"
+        },
+        {
+            "BundleGUID": "51770e6a40cfb5294b2cea42c8f7534d",
+            "FileName": "defaultpackage_share_assets_shaderdemo.bundle"
+        },
+        {
+            "BundleGUID": "4f8e329971a257ed6e33116ed8f2075d",
+            "FileName": "defaultpackage_unityshaders.bundle"
+        }
+    ]
+}
